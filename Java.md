@@ -7,6 +7,7 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
     * [Java static variable](#static_var)
     * [Java static method](#static_method)
   * [Implementing abstract data types](#adt)
+    * [Scope](#scope)
 
 <h1 id="20180412">2018.4.12</h1>
 
@@ -89,7 +90,7 @@ properties of static methods:
 
 Restrictions of static methods:
 * Static methods can not use non-static data member or call non-static methods directly.
-* ***this*** and ***super*** cannot be used in static context.
+* *this* and *super* cannot be used in static context.
 
 Generally speaking, you can ask yourself **"Does it make sense to call this method, even if no objects has been constructed yet?"** If so, it should definitely be static.
 
@@ -109,3 +110,10 @@ ADTs can be implemented with a Java class consisting the following contents.
   * ***static*** or not?
   * ***public*** or ***private***  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_2.JPG)  
+
+<h3 id="scope">Scope</h3>
+Instance methods use three kinds of variables.
+* parameter variables: specified in the method signature and initialized with client values when the method is called; **Scope: the entire method**
+* local variables: declared and initialized within the method body; **Scope: following statements in the block where they are defined**
+* instance variables: whenever there is an ambiguity, you can use the *this* prefix to identify instance variables; **Scope: the entire class**  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_3.JPG)  
