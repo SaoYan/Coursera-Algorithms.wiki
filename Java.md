@@ -11,6 +11,9 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
     * [Equality](#equality)
     * [Exceptions and Errors](#error)
     * [Assertions](#assert)
+* [2018.4.13](#20180413)
+  * [Subclass v.s. Subtype](#sub)
+  * [Class, Abstract Class, and Interface](#class_interface)
 
 <h1 id="20180412">2018.4.12</h1>
 
@@ -155,3 +158,49 @@ By default, assertions are disabled. You can enable them from the command line b
 > Suppose that you have a computed value that you might use to index into an array. If this value were negative, it would cause an *ArrayIndexOutOfBoundsException* sometime later. But if you write the code  
 > `assert index >= 0;`  
 > you can pinpoint the place where the error occurred.
+
+<h1 id="20180413">2018.4.13</h1>
+
+<h2 id="sub">Subclass v.s. Subtype</h2>
+
+* What is "type"?
+When we say that the number 5 is of **type** integer, we are stating the following aspects:
+ * 5 belongs to a set of possible values
+ * There is a valid set of methods can be performed on the value (such as addition and subtraction).
+ * There are a set of properties that are always satisfied
+* What is "subtype"
+Subtype is also a type, which has a relation to another type, called *parent type* (or *super type*). The subtype must satisfy the all the features (values, methods and properties) of the parent type.
+
+Consider the following pseudo codes, which define type *List of integers*.
+```
+class List
+{
+  data = new Array();
+
+  Integer size()
+  {
+    return data.length;
+  }
+
+  void extend(Integer anInteger)
+  {
+    data[end+1] = anInteger;
+  }
+}
+
+```
+Then let's define *Set of integers* as a **subclass** of the *List of integers*.
+```
+class Set, inheriting from: List
+{
+  void extend(Integer anInteger)
+  {
+    if (data.notContains(anInteger))
+    {
+      super.extend(anInteger);
+    }
+  }
+}
+
+```
+*Set of integers* is a **subclass** of *List of Integers*, but is not a **subtype**, because the definition of the method *extend()* has been changed (override).
