@@ -70,3 +70,12 @@ public class Student
 ```
 In this case with static variable, the memory look like:  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_1.JPG)
+
+### Java static method
+* Static methods belong to the class rather than object of a class.  
+* Static methods can be invoked without the need for creating an instance of a class.  
+* Static methods can access static data member and can change the value of it.  
+One rule: ask yourself **"does it make sense to call this method, even if no objects has been constructed yet?"** If so, it should definitely be static.  
+Restrictions of static methods:
+* Static methods can not use non-static data member or call non-static methods directly.
+* *this* and *super* cannot be used in static context.
