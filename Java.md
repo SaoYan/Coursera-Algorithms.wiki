@@ -20,6 +20,7 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
 <h1 id="20180412">2018.4.12</h1>
 
 <h2 id="arrays">Arrays</h2>
+
 * Long form code  
 ```
 N = 100;
