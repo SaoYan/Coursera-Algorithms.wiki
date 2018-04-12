@@ -39,7 +39,7 @@ Declare an array and mutually initialize it.
 ```
 int[] a = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9};
 ```
-* Aliasing
+* Aliasing  
 If we assign one array name to another, then both refer to the same array. Change the value of one will influence another.
 ```
 int[] a = new int[100];
@@ -127,14 +127,13 @@ Instance methods use three kinds of variables.
 
 <h3 id="equality">Equality</h3>
 
-Every Java type inherits the method *equals()* from *Object*. When we define our own data types we need to override *equals()*. There are some convention in Java.    
+Every Java type inherits the method *equals()* from *Object*. When we define our own data types we need to override *equals()*. There are some convention about *equals()* method in Java.    
 1. *equals()* must be an equivalence relation:
   * Reflexive: x.equals(x) is true.
   * Symmetric: x.equals(y) is true if and only if y.equals(x) is true.
   * Transitive: if x.equals(y) and y.equals(z) are true, then so is x.equals(z).
-2. Other properties that *equals()* must satisfy are:
-  * Consistent: multiple invocations of x.equals(y) consistently return the same value, provided neither object is modified.
-  * Not null: x.equals(null) returns false.
+2. Consistent: multiple invocations of x.equals(y) consistently return the same value, provided neither object is modified.
+3. Not null: x.equals(null) returns false.
 
 <h3 id="error">Exceptions and Errors</h3>
 
