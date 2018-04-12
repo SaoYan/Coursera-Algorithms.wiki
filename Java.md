@@ -6,8 +6,11 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
   * [Static or not?](#static)
     * [Java static variable](#static_var)
     * [Java static method](#static_method)
-  * [Implementing abstract data types](#adt)
+  * [Designing and Implementing abstract data types](#adt)
     * [Scope](#scope)
+    * [Equality](#equality)
+    * [Exceptions and Errors](#error)
+    * [Assertions](#assert)
 
 <h1 id="20180412">2018.4.12</h1>
 
@@ -94,7 +97,7 @@ Restrictions of static methods:
 
 Generally speaking, you can ask yourself **"Does it make sense to call this method, even if no objects has been constructed yet?"** If so, it should definitely be static.
 
-<h2 id="adt">Implementing abstract data types</h2>
+<h2 id="adt">Designing and Implementing abstract data types</h2>
 
 ADTs can be implemented with a Java class consisting the following contents.
 * Instance variables
@@ -118,3 +121,39 @@ Instance methods use three kinds of variables.
 * local variables: declared and initialized within the method body; **Scope: following statements in the block where they are defined**
 * instance variables: whenever there is an ambiguity, you can use the *this* prefix to identify instance variables; **Scope: the entire class**  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_3.JPG)  
+
+<h3 id="equality">Equality</h3>
+
+Every Java type inherits the method *equals()* from *Object*. When we define our own data types we need to override *equals()*.  
+* Java's convention is that *equals()* must be an equivalence relation:
+  * Reflexive: x.equals(x) is true.
+  * Symmetric: x.equals(y) is true if and only if y.equals(x) is true.
+  * Transitive: if x.equals(y) and y.equals(z) are true, then so is x.equals(z).
+* Other properties that *equals()* must satisfy are:
+  * Consistent: multiple invocations of x.equals(y) consistently return the same value, provided neither object is modified.
+  * Not null: x.equals(null) returns false.
+
+<h3 id="error">Exceptions and Errors</h3>
+
+Some commonly seen exceptions and errors:
+* ArithmeticException. Thrown when an exceptional arithmetic condition (such as integer division by zero) occurs.
+* ArrayIndexOutOfBoundsException. Thrown when an array is accessed with an illegal index.
+* NullPointerException. Thrown when null is used where an object is required.
+* OutOfMemoryError. Thrown when the Java Virtual Machine cannot allocate an object because it is out of memory.
+* StackOverflowError. Thrown when a recursive method recurs too deeply.
+You can also create your own exceptions. The simplest kind is a *RuntimeException* that terminates execution of the program and prints an error message.
+```
+throw new RuntimeException("Error message here.");
+```
+
+<h3 id="assert">Assertions</h3>
+
+Assertions are boolean expressions which verify assumptions that we make within code we develop. If the expression is false, the program will terminate and report an error message.  
+By default, assertions are disabled. You can enable them from the command line by using the *-enableassertions* flag (*-ea* for short).  
+**Assertions are for debugging**: your program should not rely on assertions for normal operation.
+
+> Suppose that you have a computed value that you might use to index into an array. If this value were negative, it would cause an *ArrayIndexOutOfBoundsException* sometime later. But if you write the code  
+```
+> assert index >= 0;
+```
+> you can pinpoint the place where the error occurred.
