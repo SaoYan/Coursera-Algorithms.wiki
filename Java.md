@@ -203,3 +203,5 @@ class Set, inheriting from: List
 
 ```
 *Set of integers* is a **subclass** of *List of Integers*, but is not a **subtype**, because the definition of the method *extend()* has been changed (override).
+
+<h2 id="class_interface">Class, Abstract Class, and Interface</h2>
