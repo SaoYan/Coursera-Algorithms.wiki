@@ -112,6 +112,7 @@ ADTs can be implemented with a Java class consisting the following contents.
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_2.JPG)  
 
 <h3 id="scope">Scope</h3>
+
 Instance methods use three kinds of variables.
 * parameter variables: specified in the method signature and initialized with client values when the method is called; **Scope: the entire method**
 * local variables: declared and initialized within the method body; **Scope: following statements in the block where they are defined**
