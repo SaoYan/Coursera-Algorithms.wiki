@@ -1,1 +1,2 @@
-Welcome to the Coursera-Algorithms wiki!
+Part I: basis of Java programing
+Part II: notes of the course *Algorithms*
