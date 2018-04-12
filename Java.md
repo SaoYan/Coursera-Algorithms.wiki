@@ -153,7 +153,5 @@ By default, assertions are disabled. You can enable them from the command line b
 **Assertions are for debugging**: your program should not rely on assertions for normal operation.
 
 > Suppose that you have a computed value that you might use to index into an array. If this value were negative, it would cause an *ArrayIndexOutOfBoundsException* sometime later. But if you write the code  
-```
-> assert index >= 0;
-```
+> `assert index >= 0;`
 > you can pinpoint the place where the error occurred.
