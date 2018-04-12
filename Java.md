@@ -32,3 +32,41 @@ a[0] = 50;
 int[] b = a;
 b[0] = 25; // a[0] is also 25
 ```
+
+## Static or not?
+
+### Java static variable
+* The static variable can be used to refer the common property of all objects (that is not unique for each object).
+* The static variable gets memory only once in class area at the time of class loading.
+* advantage: memory efficient!
+Class definition without static variable
+```
+public class Student
+{
+  private int ID;
+  private String Name;
+  private String College = "SFU";
+}
+```
+New memory is required each time we instantiate a *Student* object. Since *College* is common property for all objects, making it static will save lots of memory.
+```
+public class Student
+{
+  private int ID;
+  private String Name;
+  private static String College = "SFU";
+
+  public Student(int id, String name)
+  {
+    ID = id;
+    Name = name;
+  }
+
+  public void display()
+  {
+    System.out.printf("%s student info: ID: %d Name: %s", College, ID, Name);
+  }
+}
+```
+In this case with static variable, the memory look like:  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_1.JPG)
