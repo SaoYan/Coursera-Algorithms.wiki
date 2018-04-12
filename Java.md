@@ -163,7 +163,7 @@ By default, assertions are disabled. You can enable them from the command line b
 
 <h2 id="sub">Subclass v.s. Subtype</h2>
 
-* What is "type"?
+* What is "type"?  
 When we say that the number 5 is of **type** integer, we are stating the following aspects:
  * 5 belongs to a set of possible values
  * There is a valid set of methods can be performed on the value (such as addition and subtraction).
