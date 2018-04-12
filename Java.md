@@ -2,10 +2,11 @@ Basic notes on Java programming
 This note is for my own use. It is not meant to provide a comprehensive introduction.
 
 * [2018.4.12](#20180412)
-    * [Arrays](#arrays)
-    * [Static or not?](#static)
-        * [Java static variable](#static_var)
-        * [Java static method](#static_method)
+  * [Arrays](#arrays)
+  * [Static or not?](#static)
+    * [Java static variable](#static_var)
+    * [Java static method](#static_method)
+  * [Implementing abstract data types](#adt)
 
 <h1 id="20180412">2018.4.12</h1>
 
@@ -88,6 +89,23 @@ properties of static methods:
 
 Restrictions of static methods:
 * Static methods can not use non-static data member or call non-static methods directly.
-* *this* and *super* cannot be used in static context.
+* ***this*** and ***super*** cannot be used in static context.
 
 Generally speaking, you can ask yourself **"Does it make sense to call this method, even if no objects has been constructed yet?"** If so, it should definitely be static.
+
+<h2 id="adt">Implementing abstract data types</h2>
+
+ADTs can be implemented with a Java class consisting the following contents.
+* Instance variables
+  * ***static*** or not?
+  * visibility modifier: ***public*** or ***private***?
+  * whether to be changed once initialized： ***final*** or not?
+  * default initial value (if not initialized in the constructor): 0 for primitive numeric types, false for boolean, and null
+* Constructors
+  * always share the same name as the class
+  * can be overloaded
+  * no return value
+* Instance methods
+  * ***static*** or not?
+  * ***public*** or ***private***  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_2.JPG)  
