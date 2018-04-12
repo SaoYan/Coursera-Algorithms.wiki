@@ -1,2 +1,2 @@
-Part I: basis of Java programing
+Part I: basis of Java programming  
 Part II: notes of the course *Algorithms*
