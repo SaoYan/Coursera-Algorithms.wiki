@@ -103,16 +103,16 @@ Generally speaking, you can ask yourself **"Does it make sense to call this meth
 <h2 id="adt">Designing and Implementing abstract data types</h2>
 
 ADTs can be implemented with a Java class consisting the following contents.
-* Instance variables
+1. Instance variables
   * ***static*** or not?
   * visibility modifier: ***public*** or ***private***?
   * whether to be changed once initialized： ***final*** or not?
   * default initial value (if not initialized in the constructor): 0 for primitive numeric types, false for boolean, and null
-* Constructors
+2. Constructors
   * always share the same name as the class
   * can be overloaded
   * no return value
-* Instance methods
+3. Instance methods
   * ***static*** or not?
   * ***public*** or ***private***  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_2.JPG)  
@@ -127,12 +127,12 @@ Instance methods use three kinds of variables.
 
 <h3 id="equality">Equality</h3>
 
-Every Java type inherits the method *equals()* from *Object*. When we define our own data types we need to override *equals()*.  
-* Java's convention is that *equals()* must be an equivalence relation:
+Every Java type inherits the method *equals()* from *Object*. When we define our own data types we need to override *equals()*. There are some convention in Java.    
+1. *equals()* must be an equivalence relation:
   * Reflexive: x.equals(x) is true.
   * Symmetric: x.equals(y) is true if and only if y.equals(x) is true.
   * Transitive: if x.equals(y) and y.equals(z) are true, then so is x.equals(z).
-* Other properties that *equals()* must satisfy are:
+2. Other properties that *equals()* must satisfy are:
   * Consistent: multiple invocations of x.equals(y) consistently return the same value, provided neither object is modified.
   * Not null: x.equals(null) returns false.
 
@@ -163,12 +163,12 @@ By default, assertions are disabled. You can enable them from the command line b
 
 <h2 id="sub">Subclass v.s. Subtype</h2>
 
-* What is "type"?  
+1. What is "type"?  
 When we say that the number 5 is of **type** integer, we are stating the following aspects:
  * 5 belongs to a set of possible values
  * There is a valid set of methods can be performed on the value (such as addition and subtraction).
  * There are a set of properties that are always satisfied
-* What is "subtype"
+2. What is "subtype"
 Subtype is also a type, which has a relation to another type, called *parent type* (or *super type*). The subtype must satisfy the all the features (values, methods and properties) of the parent type.
 
 Consider the following pseudo codes, which define type *List of integers*.
