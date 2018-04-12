@@ -6,16 +6,6 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
     * [Static or not?](#static)
         * [Java static variable](#static_var)
         * [Java static method](#static_method)
-    * []
-* [Part II The proposed CNN model](#Part2)
-    * [2.1 The method in the reference paper](#2.1)
-    * [2.2 My model](#2.2)
-        * [2.2.1 Generate background image](#2.2.1)
-        * [2.2.2 CNN for background subtraction](#2.2.2)
-* [Part III Experiment details](#Part3)
-    * [3.1 Dataset](#3.1)
-    * [3.2 Training](#3.2)
-    * [3.3 Challenges](#3.3)
 
 <h1 id="20180412">2018.4.12</h1>
 
