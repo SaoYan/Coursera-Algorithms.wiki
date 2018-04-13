@@ -218,7 +218,11 @@ class Set, inheriting from: List
 
 <h2 id="interface">Interface</h2>
 
-A Java interface cannot contain an implementation of the methods, only the signature (name, parameters and exceptions) of the method. Java interface is a way to achieve **polymorphism**.
+Usually, a Java interface cannot contain an implementation of the methods, only the signature (name, parameters and exceptions) of the method. Java interface is a way to achieve **polymorphism**.  
+
+Q: what is the relationship between classes and interfaces?
+A:  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_4.jpg)
 
 <h3 id="declare">Declare an Interface</h3>
 
@@ -264,7 +268,7 @@ You cannot create instances of a Java interface by itself. You must always creat
 
 A Java class can implement multiple Java interfaces. In that case the class must implement all the methods declared in all the interfaces implemented.
 ```
-public class Person inplements
+public class Person implements
   Speak_1, Speak_2
 {
   public void sayHello()
@@ -283,3 +287,20 @@ public class Person inplements
 
 Q: Is it really true that Java interfaces cannot contain an implementation of the methods?  
 A: Not exactly.  
+
+> Suppose an API needs to add a method to one of its interfaces. If the API just adds the method to the desired interface, all classes that implements the interface must implement that new method. That couble be fine if all the classes are located within the API. But if some classes are located in client code of the API, then that code breaks.  
+> To alleviate this problem, Java 8 has added the concept of ***interface default methods*** to Java interfaces.  
+
+You mark a method as a default method using the *default* keyword. Classes that implement the interface but contain no implementation for the default methods will then automatically get the default implementation. A class can also override the implementation of default methods.    
+Now let's add a default method to *Speak_2*  
+```
+public interface Speak_2
+{
+  public void sayGoodbye();
+
+  default public void sayMorning()
+  {
+    System.out.println("Good Morning");
+  }
+}
+```
