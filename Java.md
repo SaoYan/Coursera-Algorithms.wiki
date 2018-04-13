@@ -214,13 +214,13 @@ class Set, inheriting from: List
 
 <h2 id="class">Class</h2>
 
-<h2 id="abclass"Abstract Class</h2>
+<h2 id="abclass">Abstract Class</h2>
 
 <h2 id="interface">Interface</h2>
 
 A Java interface cannot contain an implementation of the methods, only the signature (name, parameters and exceptions) of the method. Java interface is a way to achieve **polymorphism**.
 
-<h2 id="declare">Declare an Interface</h2>
+<h3 id="declare">Declare an Interface</h3>
 
 An interface is declared using the Java *interface* keyword. Here we declare two interfaces.  
 ```
@@ -241,7 +241,7 @@ System.out.println(Speak_1.hello);
 ```
 Note that in most cased **it does not makes sense to place variables in an interface**. Here we just use *Speak_1* as an example.  
 
-<h2 id="implement">Implementing an Interface</h2>
+<h3 id="implement">Implementing an Interface</h3>
 
 The methods of an interface need to be implemented by some class before you can access it. A class that implements an interface must implement all the methods declared in the interface. The methods must have the exact same signature (name + parameters) as declared in the interface.  
 ```
@@ -260,7 +260,7 @@ speak.sayHello();
 ```
 You cannot create instances of a Java interface by itself. You must always create an instance of some class that implements the interface.
 
-<h2 id="implement_multi">Implementing Multiple Interfaces</h2>
+<h3 id="implement_multi">Implementing Multiple Interfaces</h3>
 
 A Java class can implement multiple Java interfaces. In that case the class must implement all the methods declared in all the interfaces implemented.
 ```
@@ -279,7 +279,7 @@ public class Person inplements
 }
 ```
 
-<h2 id="default_methods">Interface Default Methods</h2>
+<h3 id="default_methods">Interface Default Methods</h3>
 
 Q: Is it really true that Java interfaces cannot contain an implementation of the methods?  
 A: Not exactly.  
