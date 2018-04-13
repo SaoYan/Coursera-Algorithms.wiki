@@ -13,8 +13,16 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
     * [Assertions](#assert)
 * [2018.4.13](#20180413)
   * [Subclass v.s. Subtype](#sub)
-  * [Class, Abstract Class, and Interface](#class_interface)
-
+  * [Class](#class)
+  * [Abstract Class](#abclass)
+  * [Interface](#interface)
+    * [Declare an Interface](#declare)
+    * [Implementing an Interface](#implement)
+    * [Interface Default Methods](#default_methods)
+* [2018.4.14](#20180414)
+  * [Encapsulation](#encapsulation)
+  * [Inheritance](#inheritance)
+  * [Polymorphism](#polymorphism)
 <h1 id="20180412">2018.4.12</h1>
 
 <h2 id="arrays">Arrays</h2>
@@ -204,4 +212,74 @@ class Set, inheriting from: List
 ```
 *Set of integers* is a **subclass** of *List of Integers*, but is not a **subtype**, because the definition of the method *extend()* has been changed (override).
 
-<h2 id="class_interface">Class, Abstract Class, and Interface</h2>
+<h2 id="class">Class</h2>
+
+<h2 id="abclass"Abstract Class</h2>
+
+<h2 id="interface">Interface</h2>
+
+A Java interface cannot contain an implementation of the methods, only the signature (name, parameters and exceptions) of the method. Java interface is a way to achieve **polymorphism**.
+
+<h2 id="declare">Declare an Interface</h2>
+
+An interface is declared using the Java *interface* keyword. Here we declare two interfaces.  
+```
+public interface Speak_1
+{
+  public String hello = "Hello";
+  public void sayHello();
+}
+
+public interface Speak_2
+{
+  public void sayGoodbye();
+}
+```
+The interface *Speak_1* contains one variable and one method. The variable can be accessed directly from the interface (similar to accessing a static variable in a class).  
+```
+System.out.println(Speak_1.hello);
+```
+Note that in most cased **it does not makes sense to place variables in an interface**. Here we just use *Speak_1* as an example.  
+
+<h2 id="implement">Implementing an Interface</h2>
+
+The methods of an interface need to be implemented by some class before you can access it. A class that implements an interface must implement all the methods declared in the interface. The methods must have the exact same signature (name + parameters) as declared in the interface.  
+```
+public class Person_1 implements Speak_1
+{
+  public void sayHello()
+  {
+    System.out.println("Hello");
+  }
+}
+```
+Once a Java class implements an Java interface you can use an instance of that class as an instance of that interface.  
+```
+Speak_1 speak = new Person_1();
+speak.sayHello();
+```
+You cannot create instances of a Java interface by itself. You must always create an instance of some class that implements the interface.
+
+<h2 id="implement_multi">Implementing Multiple Interfaces</h2>
+
+A Java class can implement multiple Java interfaces. In that case the class must implement all the methods declared in all the interfaces implemented.
+```
+public class Person inplements
+  Speak_1, Speak_2
+{
+  public void sayHello()
+  {
+    System.out.println("Hello");
+  }
+
+  public void sayGoodbye()
+  {
+    System.out.println("Goodbye");
+  }
+}
+```
+
+<h2 id="default_methods">Interface Default Methods</h2>
+
+Q: Is it really true that Java interfaces cannot contain an implementation of the methods?  
+A: Not exactly.  
