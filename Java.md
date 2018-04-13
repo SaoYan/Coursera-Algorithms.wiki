@@ -16,10 +16,11 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
   * [Class](#class)
   * [Abstract Class](#abclass)
   * [Interface](#interface)
-    * [Declare an Interface](#declare)
-    * [Implementing an Interface](#implement)
-    * [Default Method in Interface](#default_method)
-    * [Static Method in Interface](#static_method)
+    * [Declare an Interface](#declare_interface)
+    * [Implementing an Interface](#implement_interface)
+    * [Implementing Multiple Interfaces](#implement_multiple_interface)
+    * [Default Method in Interface](#interface_default_method)
+    * [Static Method in Interface](#interface_static_method)
     * [Interface inheritance](#interface_inheritance)
 * [2018.4.14](#20180414)
   * [Encapsulation](#encapsulation)
@@ -226,7 +227,7 @@ Q: what is the relationship between classes and interfaces?
 A:  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_4.jpg)
 
-<h3 id="declare">Declare an Interface</h3>
+<h3 id="declare_interface">Declare an Interface</h3>
 
 An interface is declared using the *interface* keyword. Here we declare two interfaces.  
 ```
@@ -247,7 +248,7 @@ System.out.println(Speak_1.hello);
 ```
 Note that in most cased **it does not makes sense to place variables in an interface**. Here we just use *Speak_1* as an example.  
 
-<h3 id="implement">Implementing an Interface</h3>
+<h3 id="implement_interface">Implementing an Interface</h3>
 
 The methods of an interface need to be implemented by some class before you can access it. A class that implements an interface must implement all the methods declared in the interface. The methods must have the exact same signature as declared in the interface.  
 ```
@@ -267,7 +268,7 @@ speak.sayHello();
 ```
 You cannot create instances of a Java interface by itself. You must always create an instance of some class that implements the interface.
 
-<h3 id="implement_multi">Implementing Multiple Interfaces</h3>
+<h3 id="implement_multiple_interface">Implementing Multiple Interfaces</h3>
 
 A Java class can implement multiple Java interfaces. In that case the class must implement all the methods declared in all the interfaces implemented.
 ```
@@ -286,7 +287,7 @@ public class Person
 }
 ```
 
-<h3 id="default_method">Default Method in Interface</h3>
+<h3 id="interface_default_method">Default Method in Interface</h3>
 
 Q: Is it really true that Java interfaces cannot contain an implementation of the methods?  
 A: Not exactly.  
@@ -308,7 +309,7 @@ public interface Speak_2
 }
 ```
 
-<h3 id="static_method">Static Method in Interface</h3>
+<h3 id="interface_static_method">Static Method in Interface</h3>
 
 Since Java 8, static methods are allowed in interfaces.  
 ```
