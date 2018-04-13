@@ -18,7 +18,9 @@ This note is for my own use. It is not meant to provide a comprehensive introduc
   * [Interface](#interface)
     * [Declare an Interface](#declare)
     * [Implementing an Interface](#implement)
-    * [Interface Default Methods](#default_methods)
+    * [Default Method in Interface](#default_method)
+    * [Static Method in Interface](#static_method)
+    * [Interface inheritance](#interface_inheritance)
 * [2018.4.14](#20180414)
   * [Encapsulation](#encapsulation)
   * [Inheritance](#inheritance)
@@ -218,15 +220,15 @@ class Set, inheriting from: List
 
 <h2 id="interface">Interface</h2>
 
-Usually, a Java interface cannot contain an implementation of the methods, only the signature (name, parameters and exceptions) of the method. Java interface is a way to achieve **polymorphism**.  
+Usually, a Java interface cannot contain an implementation of the methods, only the signature (name, parameters and exceptions) of the method. Java interface is a way to achieve **polymorphism**.   
 
-Q: what is the relationship between classes and interfaces?
+Q: what is the relationship between classes and interfaces?  
 A:  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Java_figure_4.jpg)
 
 <h3 id="declare">Declare an Interface</h3>
 
-An interface is declared using the Java *interface* keyword. Here we declare two interfaces.  
+An interface is declared using the *interface* keyword. Here we declare two interfaces.  
 ```
 public interface Speak_1
 {
@@ -247,9 +249,10 @@ Note that in most cased **it does not makes sense to place variables in an inter
 
 <h3 id="implement">Implementing an Interface</h3>
 
-The methods of an interface need to be implemented by some class before you can access it. A class that implements an interface must implement all the methods declared in the interface. The methods must have the exact same signature (name + parameters) as declared in the interface.  
+The methods of an interface need to be implemented by some class before you can access it. A class that implements an interface must implement all the methods declared in the interface. The methods must have the exact same signature as declared in the interface.  
 ```
-public class Person_1 implements Speak_1
+public class Person_1
+  implements Speak_1
 {
   public void sayHello()
   {
@@ -268,8 +271,8 @@ You cannot create instances of a Java interface by itself. You must always creat
 
 A Java class can implement multiple Java interfaces. In that case the class must implement all the methods declared in all the interfaces implemented.
 ```
-public class Person implements
-  Speak_1, Speak_2
+public class Person
+  implements Speak_1, Speak_2
 {
   public void sayHello()
   {
@@ -283,7 +286,7 @@ public class Person implements
 }
 ```
 
-<h3 id="default_methods">Interface Default Methods</h3>
+<h3 id="default_method">Default Method in Interface</h3>
 
 Q: Is it really true that Java interfaces cannot contain an implementation of the methods?  
 A: Not exactly.  
@@ -292,7 +295,7 @@ A: Not exactly.
 > To alleviate this problem, Java 8 has added the concept of ***interface default methods*** to Java interfaces.  
 
 You mark a method as a default method using the *default* keyword. Classes that implement the interface but contain no implementation for the default methods will then automatically get the default implementation. A class can also override the implementation of default methods.    
-Now let's add a default method to *Speak_2*  
+Now let's add a default method to *Speak_2*.  
 ```
 public interface Speak_2
 {
@@ -302,5 +305,44 @@ public interface Speak_2
   {
     System.out.println("Good Morning");
   }
+}
+```
+
+<h3 id="static_method">Static Method in Interface</h3>
+
+Since Java 8, static methods are allowed in interfaces.  
+```
+public interface Speak_2
+{
+  public void sayGoodbye();
+
+  public static void sayMorning()
+  {
+    System.out.println("Good Morning");
+  }
+}
+```
+Then we can invoke *sayMorning()* without an interface instance.
+```
+Speak_2.sayMorning();
+```
+
+<h3 id="interface_inheritance">Interface inheritance</h3>
+
+It is possible for a Java interface to inherit from another Java interface, using the *extends* keyword.  
+```
+public interface SubSpeak_2
+  extends Speak_2
+{
+  public void sayEvening();
+}
+```
+In this case, if a class implements *SubSpeak_2*, that class has to implement all methods defined in both *Speak_2* and *SubSpeak_2*.  
+Interfaces can inherit from multiple super-interfaces.
+```
+public interface SubSpeak
+  extends Speak_1, Speak_2
+{
+  public void sayEvening();
 }
 ```
