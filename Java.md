@@ -339,7 +339,7 @@ public interface SubSpeak_2
 }
 ```
 In this case, if a class implements *SubSpeak_2*, that class has to implement all methods defined in both *Speak_2* and *SubSpeak_2*.  
-Interfaces can inherit from multiple super-interfaces.
+An interface can inherit from multiple super-interfaces (while a class can only inherit from one super-class).
 ```
 public interface SubSpeak
   extends Speak_1, Speak_2
