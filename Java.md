@@ -96,7 +96,7 @@ public class Student
 }
 ```
 In this case with static variable, the memory look like:  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_1.JPG)
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_1.jpg)
 
 <h3 id="static_method">Java static method</h3>
 
@@ -126,7 +126,7 @@ ADTs can be implemented with a Java class consisting the following contents.
 3. Instance methods
   * ***static*** or not?
   * ***public*** or ***private***  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_2.JPG)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_2.jpg)  
 
 <h3 id="scope">Scope</h3>
 
@@ -134,7 +134,7 @@ Instance methods use three kinds of variables.
 * parameter variables: specified in the method signature and initialized with client values when the method is called; **Scope: the entire method**
 * local variables: declared and initialized within the method body; **Scope: following statements in the block where they are defined**
 * instance variables: whenever there is an ambiguity, you can use the *this* prefix to identify instance variables; **Scope: the entire class**  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_3.JPG)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_3.jpg)  
 
 <h3 id="equality">Equality</h3>
 
@@ -225,7 +225,7 @@ Usually, a Java interface cannot contain an implementation of the methods, only 
 
 Q: what is the relationship between classes and interfaces?  
 A:  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_4.JPG)
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_4.jpg)
 
 <h3 id="declare_interface">Declare an Interface</h3>
 
