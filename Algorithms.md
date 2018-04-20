@@ -2,6 +2,7 @@
   * [Union Find](#union_find)
     * [Algorithm 1 - Quick Find](#quick_find)
     * [Algorithm 2 - Quick Union](#quick_union)
+    * [Improvement 1 - Weighted Quick Union](#weighted_quick_union)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -106,14 +107,6 @@ public class QuickUnionUF {
   }
 
   private int findRoot(int p) {
-    // int root;
-    // int parent = id[p];
-    // if (id[parent] != parent)
-    //   root = findRoot(parent);
-    // else
-    //   root = parent;
-    // return root;
-
     while (p != id[p])
       p = id[p];
     return p;
@@ -148,3 +141,36 @@ public class QuickUnionUF {
 
 3. Time complexity  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_4.png)
+
+<h3 id="weighted_quick_union">Algorithm 2 - Weighted Quick Union</h3>
+
+1. Data structure  
+* Goal: avoiding tall trees
+* Keep track of size of each tree (number of objects).
+* Always link root of smaller tree to root of larger tree.
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_5.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_6.png)
+
+2. Implementation
+Function *isConnected*: unchanged
+Function *union*: changed
+```
+if (size[rootp] < size[rootq]) {
+  id[rootp] = id[rootq];
+  size[rootq] += size[rootp];
+}
+else {
+  id[rootq] = id[rootp];
+  size[rootp] += size[rootq];
+}
+```
+
+3. Analysis  
+**Proposition** Depth of any node *x* is at most *log2 N*  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_7.png)  
+**Prof**  
+The depth of *x* increases by 1 whenever tree *T1* containing *x* is merged into another tree *T2*.  
+* The size of the tree containing *x* at least doubles since | *T2* | ≥ | *T1* |.  
+* Size of tree containing x can double at most *log2 N* times.  
+Thus the depth of *x* increases for at most *log2 N* times.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png) 
