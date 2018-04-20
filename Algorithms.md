@@ -172,4 +172,5 @@ The depth of *x* increases by 1 whenever tree *T1* containing *x* is merged into
 * The size of the tree containing *x* at least doubles since | *T2* | ≥ | *T1* |.  
 * Size of tree containing x can double at most *log2 N* times.  
 Thus the depth of *x* increases for at most *log2 N* times.  
+Based on the above proposition, the time complexity of weighted quick union is as follows.
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png)
