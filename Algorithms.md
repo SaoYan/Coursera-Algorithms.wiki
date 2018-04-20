@@ -151,8 +151,8 @@ public class QuickUnionUF {
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_5.png)  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_6.png)
 
-2. Implementation
-Function *isConnected*: unchanged
+2. Implementation  
+Function *isConnected*: unchanged  
 Function *union*: changed
 ```
 if (size[rootp] < size[rootq]) {
@@ -166,11 +166,10 @@ else {
 ```
 
 3. Analysis  
-**Proposition** Depth of any node *x* is at most *log2 N*  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_7.png)  
 **Prof**  
 The depth of *x* increases by 1 whenever tree *T1* containing *x* is merged into another tree *T2*.  
 * The size of the tree containing *x* at least doubles since | *T2* | ≥ | *T1* |.  
 * Size of tree containing x can double at most *log2 N* times.  
 Thus the depth of *x* increases for at most *log2 N* times.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png) 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png)
