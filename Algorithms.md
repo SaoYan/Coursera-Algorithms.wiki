@@ -152,6 +152,7 @@ public class QuickUnionUF {
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_6.png)
 
 2. Implementation  
+[Get access to complete code.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_1/WeightedQuickUnion)
 Function *isConnected*: unchanged  
 Function *union*: changed
 ```
