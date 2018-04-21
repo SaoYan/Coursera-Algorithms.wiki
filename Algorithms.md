@@ -4,6 +4,7 @@
     * [Algorithm 2 - Quick Union](#quick_union)
     * [Improvement 1 - Weighted Quick Union](#weighted_quick_union)
     * [Improvement 2 - Path Compression](#path_compression)
+    * [Summary](#union_find_summary)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -169,7 +170,7 @@ else {
 
 3. Analysis  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_7.png)  
-**Prof**  
+**Proof**  
 The depth of *x* increases by 1 whenever tree *T1* containing *x* is merged into another tree *T2*.  
 * The size of the tree containing *x* at least doubles since | *T2* | ≥ | *T1* |.  
 * Size of tree containing x can double at most *log2 N* times.  
@@ -203,4 +204,8 @@ private int findRoot(int p) {
 ```
 
 3. Analysis  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_14.png) 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_14.png)
+
+<h3 id="union_find_summary">Summary</h3>
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_15.png)
