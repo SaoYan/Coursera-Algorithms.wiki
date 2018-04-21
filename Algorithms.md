@@ -5,6 +5,7 @@
     * [Improvement 1 - Weighted Quick Union](#weighted_quick_union)
     * [Improvement 2 - Path Compression](#path_compression)
     * [Summary](#union_find_summary)
+    * [Application - Percolation](#percolation)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -189,7 +190,8 @@ Look at this simple demo:
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_12.png)  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_13.png)  
 
-2. Implementation
+2. Implementation  
+[Get access to complete code.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_1/WeightedQuickUnionPC)
 Modify the function *findRoot*.  
 * "Full" Path Compression (just like the above demo): add second loop to *root()* to set the *id[]* of each examined node to the root.  
 * "Half" Path Compression: Make every other node in path point to its grandparent (thereby halving path length).  
@@ -209,3 +211,9 @@ private int findRoot(int p) {
 <h3 id="union_find_summary">Summary</h3>
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_15.png)
+
+<h3 id="percolation">Application - Percolation</h3>
+
+The model: refer to the slides.
+
+[Get access to source code.]()
