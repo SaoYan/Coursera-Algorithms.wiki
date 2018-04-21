@@ -202,4 +202,5 @@ private int findRoot(int p) {
 }
 ```
 
-3. Analysis
+3. Analysis  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_14.png) 
