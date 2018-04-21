@@ -3,6 +3,7 @@
     * [Algorithm 1 - Quick Find](#quick_find)
     * [Algorithm 2 - Quick Union](#quick_union)
     * [Improvement 1 - Weighted Quick Union](#weighted_quick_union)
+    * [Improvement 2 - path compression](#path_compression)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -142,9 +143,9 @@ public class QuickUnionUF {
 3. Time complexity  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_4.png)
 
-<h3 id="weighted_quick_union">Algorithm 2 - Weighted Quick Union</h3>
+<h3 id="weighted_quick_union">Improvement 1 - Weighted Quick Union</h3>
 
-1. Data structure  
+1. The model  
 * Goal: avoiding tall trees
 * Keep track of size of each tree (number of objects).
 * Always link root of smaller tree to root of larger tree.
@@ -175,3 +176,18 @@ The depth of *x* increases by 1 whenever tree *T1* containing *x* is merged into
 Thus the depth of *x* increases for at most *log2 N* times.  
 Based on the above proposition, the time complexity of weighted quick union is as follows.
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png)
+
+<h3 id="path_compression">Improvement 2 - path compression</h3>
+
+1. The model  
+Just after computing the root of p, set the id of each examined node to point to that root.  
+Look at this simple demo:  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_9.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_10.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_11.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_12.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_13.png)  
+
+2. Implementation
+
+3. Analysis
