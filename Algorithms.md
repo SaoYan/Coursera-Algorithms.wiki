@@ -3,7 +3,7 @@
     * [Algorithm 1 - Quick Find](#quick_find)
     * [Algorithm 2 - Quick Union](#quick_union)
     * [Improvement 1 - Weighted Quick Union](#weighted_quick_union)
-    * [Improvement 2 - path compression](#path_compression)
+    * [Improvement 2 - Path Compression](#path_compression)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -177,7 +177,7 @@ Thus the depth of *x* increases for at most *log2 N* times.
 Based on the above proposition, the time complexity of weighted quick union is as follows.
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png)
 
-<h3 id="path_compression">Improvement 2 - path compression</h3>
+<h3 id="path_compression">Improvement 2 - Path Compression</h3>
 
 1. The model  
 Just after computing the root of p, set the id of each examined node to point to that root.  
@@ -189,5 +189,17 @@ Look at this simple demo:
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_13.png)  
 
 2. Implementation
+Modify the function *findRoot*.  
+* "Full" Path Compression (just like the above demo): add second loop to *root()* to set the *id[]* of each examined node to the root.  
+* "Half" Path Compression: Make every other node in path point to its grandparent (thereby halving path length).  
+```
+private int findRoot(int p) {
+  while (p != id[p]) {
+    id[p] = id[id[p]];
+    p = id[p];
+  }
+  return p;
+}
+```
 
 3. Analysis
