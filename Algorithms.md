@@ -43,44 +43,16 @@ Integer array id[] of length N; p and q are connected if and only if they have t
 2. Implementation  
 [Get access to complete code.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_1/QuickFind)
 ```
-public class QuickFindUF {
-  private int[] id;
+public boolean isConnected(int p, int q) {
+  return id[q] == id[p];
+}
 
-  // initialization
-  public QuickFindUF(int N) {
-    id = new int[N];
-    for (int i = 0; i < N; i++)
-      id[i] = i;
-  }
-
-  // quick find
-  public boolean isConnected(int p, int q) {
-    boolean flag;
-    try {
-      flag = (id[q] == id[p]);
-    }
-    catch (ArrayIndexOutOfBoundsException e) {
-      String error = String.format("index should be from 0 to %d\n", id.length-1);
-      throw new RuntimeException(error);
-    }
-    return flag;
-  }
-
-  // union command
-  public void union(int p, int q) {
-    int pid, qid;
-    try {
-      pid = id[p];
-      qid = id[q];
-    }
-    catch (ArrayIndexOutOfBoundsException e) {
-      String error = String.format("index should be from 0 to %d\n", id.length-1);
-      throw new RuntimeException(error);
-    }
-    for (int i =0; i < id.length; i++) {
-      if (id[i] == pid)
-        id[i] = qid;
-    }
+public void union(int p, int q) {
+  int pid = id[p];
+  int qid = id[q];
+  for (int i =0; i < id.length; i++) {
+    if (id[i] == pid)
+      id[i] = qid;
   }
 }
 ```
@@ -99,46 +71,20 @@ Integer array id[] of length N; id[i] is parent of i.
 2. Implementation  
 [Get access to complete code.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_1/QuickUnion)
 ```
-public class QuickUnionUF {
-  private int[] id;
+private int findRoot(int p) {
+  while (p != id[p])
+    p = id[p];
+  return p;
+}
 
-  public QuickUnionUF(int N) {
-    id = new int[N];
-    for (int i =0; i < N; i++) {
-      id[i] = i;
-    }
-  }
+public boolean isConnected(int p, int q) {
+  return findRoot(q) == findRoot(p);
+}
 
-  private int findRoot(int p) {
-    while (p != id[p])
-      p = id[p];
-    return p;
-  }
-
-  public boolean isConnected(int p, int q) {
-    boolean flag;
-    try {
-      flag = (findRoot(q) == findRoot(p));
-    }
-    catch (ArrayIndexOutOfBoundsException e) {
-      String error = String.format("index should be from 0 to %d\n", id.length-1);
-      throw new RuntimeException(error);
-    }
-    return flag;
-  }
-
-  public void union(int p, int q) {
-    int rootp, rootq;
-    try {
-      rootp = findRoot(p);
-      rootq = findRoot(q);
-    }
-    catch (ArrayIndexOutOfBoundsException e) {
-      String error = String.format("index should be from 0 to %d\n", id.length-1);
-      throw new RuntimeException(error);
-    }
-    id[rootp] = rootq;
-  }
+public void union(int p, int q) {
+  int rootp = findRoot(p);
+  int rootq = findRoot(q);
+  id[rootp] = rootq;
 }
 ```
 
@@ -159,13 +105,17 @@ public class QuickUnionUF {
 Function *isConnected*: unchanged  
 Function *union*: changed
 ```
-if (size[rootp] < size[rootq]) {
-  id[rootp] = id[rootq];
-  size[rootq] += size[rootp];
-}
-else {
-  id[rootq] = id[rootp];
-  size[rootp] += size[rootq];
+public void union(int p, int q) {
+  int rootp = findRoot(p);
+  int rootq = findRoot(q);
+  if (size[rootp] < size[rootq]) {
+    id[rootp] = id[rootq];
+    size[rootq] += size[rootp];
+  }
+  else {
+    id[rootq] = id[rootp];
+    size[rootp] += size[rootq];
+  }
 }
 ```
 
@@ -196,6 +146,7 @@ Modify the function *findRoot*.
 * "Full" Path Compression (just like the above demo): add second loop to *root()* to set the *id[]* of each examined node to the root.  
 * "Half" Path Compression: Make every other node in path point to its grandparent (thereby halving path length).  
 ```
+// "Half" Path Compression
 private int findRoot(int p) {
   while (p != id[p]) {
     id[p] = id[id[p]];
@@ -214,6 +165,6 @@ private int findRoot(int p) {
 
 <h3 id="percolation">Application - Percolation</h3>
 
-The model: refer to the slides.
+The model: refer to the slides or see [this webpage](http://coursera.cs.princeton.edu/algs4/assignments/percolation.html).
 
 [Get access to source code.]()
