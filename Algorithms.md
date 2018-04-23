@@ -165,6 +165,6 @@ private int findRoot(int p) {
 
 <h3 id="percolation">Application - Percolation</h3>
 
-The model: refer to the slides or see [this webpage](http://coursera.cs.princeton.edu/algs4/assignments/percolation.html).
+This is the first programming assignments for week 1.  
 
-[Get access to source code.]()
+Refer to the slides or see [this webpage](http://coursera.cs.princeton.edu/algs4/assignments/percolation.html).  
