@@ -6,6 +6,7 @@
     * [Improvement 2 - Path Compression](#path_compression)
     * [Summary](#union_find_summary)
     * [Application - Percolation](#percolation)
+  * [Analysis of Algorithms](#analysis_of_algorithms)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -168,3 +169,6 @@ private int findRoot(int p) {
 This is the first programming assignments for week 1.  
 
 Refer to the slides or see [this webpage](http://coursera.cs.princeton.edu/algs4/assignments/percolation.html).  
+
+
+<h2 id="analysis_of_algorithms">Analysis of Algorithms</h2>
