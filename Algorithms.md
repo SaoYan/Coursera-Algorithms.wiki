@@ -7,6 +7,7 @@
     * [Union Find - Summary](#union_find_summary)
     * [Union Find - Application: Percolation](#percolation)
   * [Analysis of Algorithms](#analysis_of_algorithms)
+    * [Mathematical models for running time](#model_running_time)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -172,3 +173,53 @@ Refer to the slides or see [this webpage](http://coursera.cs.princeton.edu/algs4
 
 
 <h2 id="analysis_of_algorithms">Analysis of Algorithms</h2>
+
+<h3 id="model_running_time">Mathematical models for running time</h3>
+
+1. Total running time: sum of (cost × frequency) for all operations.  
+* Need to analyze program to **determine set of operations**.
+* **Cost** depends on machine, compiler.
+* **Frequency** depends on algorithm, input data
+
+2. Cost  
+Cost of basic operations  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_16.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_17.png)  
+
+3. Frequency  
+
+* 1st Example: 1-SUM
+```
+int count = 0;
+for (int i = 0; i < N; i++)
+  if (a[i] == 0)
+    count++;
+```
+Given input size N    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_18.png)  
+
+* 2nd Example: 2-SUM
+```
+int count = 0;
+for (int i = 0; i < N; i++)
+  for (int j = i+1; j < N; j++)
+    if (a[i] + a[j] == 0)
+      count++;
+```
+Given input size N    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_19.png)  
+
+4. Simplifications  
+
+* Cost model: Use some basic operation as a proxy for running time.  
+For the 2-SUM example:  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_20.png)   
+
+* Tilde notation  
+  * Estimate running time (or memory) as a function of input size N.  
+  * Ignore lower order terms.  
+For the 2-SUM example:  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_21.png)  
+
+**Some discrete sum that are often used**  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_22.png)  
