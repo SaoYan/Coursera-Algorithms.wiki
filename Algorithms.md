@@ -4,8 +4,8 @@
     * [Algorithm 2 - Quick Union](#quick_union)
     * [Improvement 1 - Weighted Quick Union](#weighted_quick_union)
     * [Improvement 2 - Path Compression](#path_compression)
-    * [Summary](#union_find_summary)
-    * [Application - Percolation](#percolation)
+    * [Union Find - Summary](#union_find_summary)
+    * [Union Find - Application: Percolation](#percolation)
   * [Analysis of Algorithms](#analysis_of_algorithms)
 
 <h1 id="week_1">Week 1</h1>
@@ -160,11 +160,11 @@ private int findRoot(int p) {
 3. Analysis  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_14.png)
 
-<h3 id="union_find_summary">Summary</h3>
+<h3 id="union_find_summary">Union Find - Summary</h3>
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_15.png)
 
-<h3 id="percolation">Application - Percolation</h3>
+<h3 id="percolation">Union Find - Application: Percolation</h3>
 
 This is the first programming assignments for week 1.  
 
