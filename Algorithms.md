@@ -212,7 +212,7 @@ Given input size N
 4. Simplifications  
 
 * Cost model: Use some basic operation as a proxy for running time.  
-For the 2-SUM example:  
+For the 2-SUM example we use *array access* as cost model.    
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_20.png)   
 
 * Tilde notation  
