@@ -8,6 +8,7 @@
     * [Union Find - Application: Percolation](#percolation)
   * [Analysis of Algorithms](#analysis_of_algorithms)
     * [Mathematical models for running time](#model_running_time)
+    * [Order-of-growth Classifications](#order_of_growth_class)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -223,3 +224,14 @@ For the 2-SUM example:
 
 **Supplementary - Some discrete sum that are often used**  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_22.png)  
+
+<h3 id="order_of_growth_class">Order-of-growth Classifications</h3>
+
+1. Common order-of-growth classifications  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_23.png)
+
+2. Practical implications of order-of-growth  
+**Note: nowadays, we need linear or linearithmic algorithms in practical.**  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_24.png)  
+
+3. Case Study: Binary search  
