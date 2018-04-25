@@ -221,5 +221,5 @@ For the 2-SUM example we use *array access* as cost model.
 For the 2-SUM example:  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_21.png)  
 
-**Some discrete sum that are often used**  
+**Supplementary - Some discrete sum that are often used**  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_22.png)  
