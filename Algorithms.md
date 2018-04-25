@@ -6,9 +6,9 @@
     * [1.1.4 Improvement 2 - Path Compression](#1_1_4)
     * [1.1.5 Union Find - Summary](#1_1_5)
     * [1.1.6 Union Find - Application: Percolation](#1_1_6)
-  * [Analysis of Algorithms](#analysis_of_algorithms)
-    * [Mathematical models for running time](#model_running_time)
-    * [Order-of-growth Classifications](#order_of_growth_class)
+  * [1.2 Analysis of Algorithms](#1_2)
+    * [1.2.1 Mathematical models for running time](#1_2_1)
+    * [1.2.2 Order-of-growth Classifications](#1_2_2)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -173,9 +173,9 @@ This is the first programming assignments for week 1.
 Refer to the slides or see [this webpage](http://coursera.cs.princeton.edu/algs4/assignments/percolation.html).  
 
 
-<h2 id="analysis_of_algorithms">Analysis of Algorithms</h2>
+<h2 id="1_2">1.2 Analysis of Algorithms</h2>
 
-<h3 id="model_running_time">Mathematical models for running time</h3>
+<h3 id="1_2_1">1.2.1 Mathematical models for running time</h3>
 
 1. Total running time: sum of (cost × frequency) for all operations.  
 * Need to analyze program to **determine set of operations**.
@@ -225,7 +225,7 @@ For the 2-SUM example:
 **Supplementary - Some discrete sum that are often used**  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_22.png)  
 
-<h3 id="order_of_growth_class">Order-of-growth Classifications</h3>
+<h3 id="1_2_2">1.2.2 Order-of-growth Classifications</h3>
 
 1. Common order-of-growth classifications  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_23.png)
