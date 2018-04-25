@@ -235,3 +235,26 @@ For the 2-SUM example:
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_24.png)  
 
 3. Case Study: Binary search  
+
+Goal. Given a sorted array and a key, find index of the key in the array?  
+Binary search. Compare key against middle entry.
+* Too small, go left.
+* Too big, go right.
+* Equal, found.  
+```
+public static int binarySearch(int[] a, int key) {
+  int lo = 0, hi = a.length-1;
+  while (lo <= hi) {
+    int mid = lo + (hi - lo) / 2;
+    if (key < a[mid])
+      hi = mid - 1;
+    else if (key > a[mid])
+      lo = mid + 1;
+    else
+      return mid;
+  }
+  return -1;
+}
+```
+Mathematical Analysis  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_25.png) 
