@@ -1,18 +1,18 @@
 * [Week 1](#week_1)
-  * [Union Find](#union_find)
-    * [Algorithm 1 - Quick Find](#quick_find)
-    * [Algorithm 2 - Quick Union](#quick_union)
-    * [Improvement 1 - Weighted Quick Union](#weighted_quick_union)
-    * [Improvement 2 - Path Compression](#path_compression)
-    * [Union Find - Summary](#union_find_summary)
-    * [Union Find - Application: Percolation](#percolation)
+  * [1.1 Union Find](#1_1)
+    * [1.1.1 Algorithm 1 - Quick Find](#1_1_1)
+    * [1.1.2 Algorithm 2 - Quick Union](#1_1_2)
+    * [1.1.3 Improvement 1 - Weighted Quick Union](#1_1_3)
+    * [1.1.4 Improvement 2 - Path Compression](#1_1_4)
+    * [1.1.5 Union Find - Summary](#1_1_5)
+    * [1.1.6 Union Find - Application: Percolation](#1_1_6)
   * [Analysis of Algorithms](#analysis_of_algorithms)
     * [Mathematical models for running time](#model_running_time)
     * [Order-of-growth Classifications](#order_of_growth_class)
 
 <h1 id="week_1">Week 1</h1>
 
-<h2 id="union_find">Union-Find</h2>
+<h2 id="1_1">1.1 Union-Find</h2>
 
 Model the problem  
 
@@ -35,7 +35,7 @@ Maximal set of objects that are mutually connected.
 with their union.  
 * Connected query: Check if two objects are in the same component.
 
-<h3 id="quick_find">Algorithm 1 - Quick Find</h3>
+<h3 id="1_1_1">1.1.1 Algorithm 1 - Quick Find</h3>
 
 1. Data structure
 Integer array id[] of length N; p and q are connected if and only if they have the same id.  
@@ -63,7 +63,7 @@ public void union(int p, int q) {
 3. Time complexity  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_2.png)
 
-<h3 id="quick_union">Algorithm 2 - Quick Union</h3>
+<h3 id="1_1_2">1.1.2 Algorithm 2 - Quick Union</h3>
 
 1. Data structure
 Integer array id[] of length N; id[i] is parent of i.  
@@ -94,7 +94,7 @@ public void union(int p, int q) {
 3. Time complexity  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_4.png)
 
-<h3 id="weighted_quick_union">Improvement 1 - Weighted Quick Union</h3>
+<h3 id="1_1_3">1.1.3 Improvement 1 - Weighted Quick Union</h3>
 
 1. The model  
 * Goal: avoiding tall trees
@@ -132,7 +132,7 @@ Thus the depth of *x* increases for at most *log2 N* times.
 Based on the above proposition, the time complexity of weighted quick union is as follows.
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png)
 
-<h3 id="path_compression">Improvement 2 - Path Compression</h3>
+<h3 id="1_1_4">1.1.4 Improvement 2 - Path Compression</h3>
 
 1. The model  
 Just after computing the root of p, set the id of each examined node to point to that root.  
@@ -162,11 +162,11 @@ private int findRoot(int p) {
 3. Analysis  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_14.png)
 
-<h3 id="union_find_summary">Union Find - Summary</h3>
+<h3 id="1_1_5">1.1.5 Union Find - Summary</h3>
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_15.png)
 
-<h3 id="percolation">Union Find - Application: Percolation</h3>
+<h3 id="1_1_6">1.1.6 Union Find - Application: Percolation</h3>
 
 This is the first programming assignments for week 1.  
 
@@ -257,4 +257,4 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 Mathematical Analysis  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_25.png) 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_25.png)
