@@ -9,6 +9,7 @@
   * [1.2 Analysis of Algorithms](#1_2)
     * [1.2.1 Mathematical models for running time](#1_2_1)
     * [1.2.2 Order-of-growth Classifications](#1_2_2)
+    * [1.2.3 Theory of Algorithms](#1_2_3)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -258,3 +259,20 @@ public static int binarySearch(int[] a, int key) {
 ```
 Mathematical Analysis  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_25.png)
+
+<h3 id="1_2_3">1.2.3 Theory of Algorithms</h3>
+
+1. Types of analyses  
+* Best case.
+  * Lower bound on cost.
+  * Determined by “easiest” input.
+  * Provides a goal for all inputs.
+* Worst case.
+  * Upper bound on cost.
+  * Determined by “most difficult” input.
+  * Provides a guarantee for all inputs.
+* Average case.
+  * Expected cost for random input.
+  * Need a model for “random” input.
+  * Provides a way to predict performance.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_26.png)
