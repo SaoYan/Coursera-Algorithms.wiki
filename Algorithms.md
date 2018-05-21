@@ -292,4 +292,4 @@ Mathematical Analysis
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_27.png)
 
 **Explanation**  
-* If an algorithm is of <img src="http://latex.codecogs.com/gif.latex?\\(\Omega  \big( g \big(n\big) \big)\\)" />, it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
+* If an algorithm is of <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default$$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$"></script>, it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
