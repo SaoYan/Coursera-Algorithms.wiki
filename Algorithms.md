@@ -292,4 +292,4 @@ Mathematical Analysis
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_27.png)
 
 **Explanation**  
-* If an algorithm is of ![](https://latex.codecogs.com/gif.latex?%5COmega%20%5Cbig%28%20g%20%5Cbig%28n%5Cbig%29%20%5Cbig%29), it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
+* If an algorithm is of ![]($\Omega  \big( g \big(n\big) \big)$), it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
