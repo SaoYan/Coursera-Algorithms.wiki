@@ -291,7 +291,5 @@ Mathematical Analysis
 3. Commonly-used notations in the theory of algorithms  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_27.png)
 
-<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
-
 **Explanation**  
-* If an algorithm is of \\(\Omega  \big( g \big(n\big) \big)\\), it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
+* If an algorithm is of \\(x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\\), it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
