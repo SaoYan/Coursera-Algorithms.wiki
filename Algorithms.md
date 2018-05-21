@@ -291,5 +291,9 @@ Mathematical Analysis
 3. Commonly-used notations in the theory of algorithms  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_27.png)
 
-**Explanation**  
-* If an algorithm is of ![](http://latex.codecogs.com/gif.latex?\\frac{\\partial J}{\\partial \\theta_k^{(j)}}=\\sum_{i:r(i,j)=1}{\\big((\\theta^{(j)})^Tx^{(i)}-y^{(i,j)}\\big)x_k^{(i)}}+\\lambda \\xtheta_k^{(j)}), it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
+**Explanation 1**  
+* If an algorithm is of O(g(n)), it means that the running time of the algorithm as n gets larger is **at most** proportional to g(n).
+* If an algorithm is of Omega(g(n)), it means that the running time of the algorithm as n gets larger is **at least** proportional to g(n).
+
+**Explanation 2**  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_28.png)
