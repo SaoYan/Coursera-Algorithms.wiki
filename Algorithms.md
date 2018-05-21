@@ -276,3 +276,20 @@ Mathematical Analysis
   * Need a model for “random” input.
   * Provides a way to predict performance.  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_26.png)
+
+2. Why studying theory of algorithms?
+* Goals
+  * Establish “difficulty” of a problem.
+  * Develop “optimal” algorithms.
+* Approach
+  * Suppress details in analysis: analyze “to within a constant factor”.
+  * Eliminate variability in input model by focusing on the worst case.
+* Optimal algorithm.
+  * Performance guarantee (to within a constant factor) for any input.
+  * No algorithm can provide a better performance guarantee.
+
+3. Commonly-used notations in the theory of algorithms  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_27.png)
+
+**Explanation**  
+* If an algorithm is of <a href="https://www.codecogs.com/eqnedit.php?latex=\Omega\big(&space;g&space;\big(n\big)&space;\big)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Omega\big(&space;g&space;\big(n\big)&space;\big)" title="\Omega\big( g \big(n\big) \big)" /></a>, it means that the running time of the algorithm as n gets larger is at most proportional to g(n).
