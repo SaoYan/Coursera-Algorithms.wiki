@@ -11,6 +11,10 @@
     * [1.2.2 Order-of-growth Classifications](#1_2_2)
     * [1.2.3 Theory of Algorithms](#1_2_3)
     * [1.2.4 Memory](#1_2_4)
+    * [1.2.5 Summary - Analysis of Algorithms](#1_2_5)
+* [Week 2](#week_2)
+  * [2.1 Stacks and Queues](#2_1)
+  * [2.2 Elementary Sorts](#2_2)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -316,3 +320,12 @@ A Date object uses 32 bytes of memory.
 **Example 2**  
 A virgin String of length N uses ~ 2N bytes of memory.  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_31.png)
+
+<h3 id="1_2_5">1.2.5 Summary - Analysis of Algorithms</h3>  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_32.png)
+
+<h1 id="week_2">Week 2</h1>
+
+<h2 id="2_1">2.1 Stacks and Queues</h2>
+
+<h2 id="2_2">2.2 Elementary Sorts</h2>
