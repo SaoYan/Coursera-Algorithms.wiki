@@ -10,6 +10,7 @@
     * [1.2.1 Mathematical models for running time](#1_2_1)
     * [1.2.2 Order-of-growth Classifications](#1_2_2)
     * [1.2.3 Theory of Algorithms](#1_2_3)
+    * [1.2.4 Memory](#1_2_4)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -297,3 +298,21 @@ Mathematical Analysis
 
 **Explanation 2**  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_28.png)
+
+<h3 id="1_2_4">1.2.4 Memory</h3>
+
+1. Typical memory usage for primitive types and arrays  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_29.png)
+
+2. Typical memory usage for objects in Java
+* Object overhead: 16 bytes
+* Reference: 8 bytes
+* Padding: Each object uses a multiple of 8 bytes
+
+**Example 1**  
+A Date object uses 32 bytes of memory.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_30.png)
+
+**Example 2**  
+A virgin String of length N uses ~ 2N bytes of memory.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_31.png)
