@@ -330,7 +330,6 @@ A virgin String of length N uses ~ 2N bytes of memory.
 
 <h2 id="2_1">2.1 Stacks and Queues</h2>  
 
-**Two main tasks**
 * Stacks and queues  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_1.png)  
 *Stack:* last in first out (LIFO)
