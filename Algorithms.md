@@ -357,7 +357,12 @@ Key idea: separate interface and implementation
 * Analysis
   * Running time: Every operation takes constant time in the worst case.
   * Memory: A stack with N items uses ~ 40 N bytes. (This doesn't include the memory of strings themselves, which are owned by the clients.)  
-  ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_7.png)
-4. Array implementation
+  ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_7.png)  
+
+4. Array implementation  
+Use array s[] to store N items on stack.  
+* push(): add new item at s[N].  
+* pop(): remove item from s[N-1].
+**Defect** Stack overflows when N exceeds capacity. (**to be improved**)
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
