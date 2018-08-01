@@ -362,7 +362,13 @@ Key idea: separate interface and implementation
 4. Array implementation  
 Use array s[] to store N items on stack.  
 * push(): add new item at s[N].  
-* pop(): remove item from s[N-1].
-**Defect** Stack overflows when N exceeds capacity. (**to be improved**)
+* pop(): remove item from s[N-1].    
+**Concerns (to be improved)**   
+* Underflow: throw exception if the client pops from an empty stack.  
+* Overflow: what if N exceeds capacity? (modification: *resizing array*)
+* Null items: allow null items to be inserted
+* Loitering: still holding a reference to an object when it is no longer needed (we need to modify this for efficient use of memory)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_8.png) 
+
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
