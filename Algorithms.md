@@ -366,7 +366,7 @@ Use array s[] to store N items on stack.
 * pop(): remove item from s[N-1].    
 **Concerns (to be improved)**   
 * Underflow: throw exception if the client pops from an empty stack.  
-* Overflow: what if N exceeds capacity? (modification: *resizing array*)
+* Overflow: what if N exceeds capacity? (modification: [*resizing array*](#2_1_2))
 * Null items: allow null items to be inserted
 * Loitering: still holding a reference to an object when it is no longer needed (we need to modify this for efficient use of memory)  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_8.png)
@@ -397,7 +397,7 @@ Here we use [amortized analysis](https://en.wikipedia.org/wiki/Amortized_analysi
 pop operations takes time proportional to M. (and so the amortized cost would be constant time)  
 A simple example: the cost of inserting first N items is  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_11.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_12.png) 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_12.png)
 
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
