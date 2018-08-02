@@ -397,7 +397,12 @@ Here we use [amortized analysis](https://en.wikipedia.org/wiki/Amortized_analysi
 pop operations takes time proportional to M. (and so the amortized cost would be constant time)  
 A simple example: the cost of inserting first N items is  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_11.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_12.png)
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_12.png)  
 
+4. Which implementation to choose: resizing array vs. linked list  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_13.png)    
+Case study: Let's say in an Internet switch where packets are coming through at a great rate, you wouldn't want to be in a situation where you're missing some data because something got slow all of a sudden. Therefore, resizing array wouldn't be suitable in this situation.  
+* If the client wants to be sure that every operation's going to be fast, then linked list is the choice.  
+* If the client cares about the total amount of time, then the resizing array always has much less total cost, because individual operations are fast.
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
