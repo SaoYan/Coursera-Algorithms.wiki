@@ -15,6 +15,7 @@
 * [Week 2](#week_2)
   * [2.1 Stacks and Queues](#2_1)
     * [2.1.1 Stacks](#2_1_1)
+    * [2.1.2 Resizing Arrays](#2_1_2)
   * [2.2 Elementary Sorts](#2_2)
 
 <h1 id="week_1">Week 1</h1>
@@ -368,7 +369,35 @@ Use array s[] to store N items on stack.
 * Overflow: what if N exceeds capacity? (modification: *resizing array*)
 * Null items: allow null items to be inserted
 * Loitering: still holding a reference to an object when it is no longer needed (we need to modify this for efficient use of memory)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_8.png) 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_8.png)
+
+<h3 id="2_1_2">2.1.2 Resizing Arrays</h3>  
+
+Problem: Requiring client to provide capacity does not implement API!  
+Question: How to grow and shrink the array?
+
+1. Primitive solution  
+* push(): increase the size of array by 1  
+* pop(): decrease the size of array by 1  
+**Too expensive!**  
+* Need to copy all items to a new array
+* Inserting first N items takes quadratic time.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_9.png)  
+
+2. Modification: ensure that array resizing happens **infrequently**  
+* How to grow array: If array is full, double the size of array.  
+* How to shrink array: If array is **one-quarter full**, halve the size of array.  
+Q: Why not halve the size of array when it is one-half full?  
+A: Too expensive in worst case. Consider push-pop-push-pop-... sequence when array is full, in which case each operation takes time proportional to N.
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_10.png)  
+
+3. Performance analysis  
+Here we use [amortized analysis](https://en.wikipedia.org/wiki/Amortized_analysis): Average running time per operation over a worst-case sequence of operations.  
+**Proposition**: Starting from an empty stack, any sequence of M push and
+pop operations takes time proportional to M. (and so the amortized cost would be constant time)  
+A simple example: the cost of inserting first N items is  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_11.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_12.png) 
 
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
