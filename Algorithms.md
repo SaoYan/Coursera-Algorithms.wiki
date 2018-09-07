@@ -17,6 +17,7 @@
     * [2.1.1 Stacks](#2_1_1)
     * [2.1.2 Resizing Arrays](#2_1_2)
     * [2.1.3 Queues](#2_1_3)
+    * [2.1.4 Java generics (泛型)](#2_1_4)
   * [2.2 Elementary Sorts](#2_2)
 
 <h1 id="week_1">Week 1</h1>
@@ -426,5 +427,25 @@ queue：从linked-list的last进入，从first出
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_16.png)
 
 **This would be the programming exercise for this week!**
+
+<h3 id="2_1_4">2.1.4 Java generics (泛型机制)</h3>  
+
+We implemented: StackOfStrings.  
+We also want: StackOfURLs, StackOfInts, StackOfVans, ...  
+
+We don't have to implement a separate stack class for each type! Use Java generics!  
+* Avoid casting in client.  
+* Discover type mismatch errors at compile-time instead of run-time.  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_17.png)  
+
+1. Generic stack: linked-list implementation  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_18.png)  
+
+2. Generic stack: array implementation - non-trivial!  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_19.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_20.png)  
+
+Dong an ugly cast is not the optimal solution to this technical problem, but solving this problem is beyond this course.
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
