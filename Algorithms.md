@@ -16,6 +16,7 @@
   * [2.1 Stacks and Queues](#2_1)
     * [2.1.1 Stacks](#2_1_1)
     * [2.1.2 Resizing Arrays](#2_1_2)
+    * [2.1.3 Queues](#2_1_3)
   * [2.2 Elementary Sorts](#2_2)
 
 <h1 id="week_1">Week 1</h1>
@@ -403,6 +404,27 @@ A simple example: the cost of inserting first N items is
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_13.png)    
 Case study: Let's say in an Internet switch where packets are coming through at a great rate, you wouldn't want to be in a situation where you're missing some data because something got slow all of a sudden. Therefore, resizing array wouldn't be suitable in this situation.  
 * If the client wants to be sure that every operation's going to be fast, then linked list is the choice.  
-* If the client cares about the total amount of time, then the resizing array always has much less total cost, because individual operations are fast.
+* If the client cares about the total amount of time, then the resizing array always has much less total cost, because individual operations are fast.  
+
+<h3 id="2_1_3">2.1.3 Queues</h3>
+
+1. Linked-list implementation  
+
+* enqueue  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_14.png)
+
+* dequeue  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_15.png)  
+
+注意和stacks的实现区别：  
+stacks：从linked-list的first进入，也从first出  
+queue：从linked-list的last进入，从first出  
+所以dequeue和pop的实现是一样的  
+
+2. Array implementation  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_16.png)
+
+**This would be the programming exercise for this week!**
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
