@@ -474,7 +474,7 @@ A: Has a method that returns an *Iterator*.
 
 Q: What is an *Iterator*?  
 A: Has methods *hasNext()* and *next()*.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_22.png) 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_22.png)
 
 Q: Why bother implementing all these?  
 A: Java supports elegant client code.  
@@ -484,5 +484,11 @@ After implementing these, the client can write the following "foreach" statement
 for (String s : stack) /*which means: for each s in stack*/
   StdOut.println(s);
 ```
+
+1. Stack iterator: linked-list implementation  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_23.png)
+
+2. Stack iterator: array implementation  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_24.png)
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
