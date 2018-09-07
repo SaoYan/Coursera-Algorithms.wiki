@@ -18,6 +18,7 @@
     * [2.1.2 Resizing Arrays](#2_1_2)
     * [2.1.3 Queues](#2_1_3)
     * [2.1.4 Java generics (泛型)](#2_1_4)
+    * [2.1.5 Iteration](#2_1_5)
   * [2.2 Elementary Sorts](#2_2)
 
 <h1 id="week_1">Week 1</h1>
@@ -449,7 +450,10 @@ We don't have to implement a separate stack class for each type! Use Java generi
 Doing that ugly cast is not the optimal solution to this technical problem, but solving this problem is beyond this course.
 
 3. Autoboxing  
-In terms of primitive types, use their wrapper types!  
+
+In terms of primitive types, use their **wrapper** object types!  
+Autoboxing. Automatic cast between a primitive type and its wrapper.  
+
 e.g. instead of
 ```
 Stack<int> stack = Stack<int>()
@@ -457,6 +461,28 @@ Stack<int> stack = Stack<int>()
 do
 ```
 Stack<Integer> stack = Stack<Integer>()
+```
+
+<h3 id="2_1_5">2.1.5 Iteration</h3>
+
+Q: How to support iteration over out own data structure?  
+A: Make stack implement the *java.lang.Iterable* interface.  
+
+Q: What is *Iterable*?  
+A: Has a method that returns an *Iterator*.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_21.png)
+
+Q: What is an *Iterator*?  
+A: Has methods *hasNext()* and *next()*.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_22.png) 
+
+Q: Why bother implementing all these?  
+A: Java supports elegant client code.  
+
+After implementing these, the client can write the following "foreach" statement:
+```
+for (String s : stack) /*which means: for each s in stack*/
+  StdOut.println(s);
 ```
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
