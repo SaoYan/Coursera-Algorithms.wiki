@@ -446,6 +446,17 @@ We don't have to implement a separate stack class for each type! Use Java generi
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_19.png)   
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_20.png)  
 
-Dong an ugly cast is not the optimal solution to this technical problem, but solving this problem is beyond this course.
+Doing that ugly cast is not the optimal solution to this technical problem, but solving this problem is beyond this course.
+
+3. Autoboxing  
+In terms of primitive types, use their wrapper types!  
+e.g. instead of
+```
+Stack<int> stack = Stack<int>()
+```
+do
+```
+Stack<Integer> stack = Stack<Integer>()
+```
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
