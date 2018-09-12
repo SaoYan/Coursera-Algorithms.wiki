@@ -602,4 +602,7 @@ public class SortSimpleDemo {
 
 * Running time is sensitive to input!
   * Best case. If the array is in ascending order, insertion sort makes N - 1 compares and 0 exchanges.
-  * Worst case. If the array is in descending order (and no duplicates), insertion sort makes ~ ½ N 2 compares and ~ ½ N 2 exchanges
+  * Worst case. If the array is in descending order (and no duplicates), insertion sort makes ~ ½ N 2 compares and ~ ½ N 2 exchanges  
+
+More discussion: what about partially-sorted arrays?  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_31.png)  
