@@ -22,6 +22,7 @@
   * [2.2 Elementary Sorts](#2_2)
     * [2.2.1 Introduction](#2_2_1)
     * [2.2.2 Selection Sort](#2_2_2)
+    * [2.2.3 Insertion Sort](#2_2_3)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -591,3 +592,14 @@ public class SortSimpleDemo {
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_28.png)  
 * Running time is insensitive to input. Quadratic time, even if input is sorted
+
+<h3 id="2_2_3">2.2.3 Insertion Sort</h3>
+
+* In iteration i, swap a[i] with each larger entry to its left.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_29.png)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_30.png)  
+
+* Running time is sensitive to input!
+  * Best case. If the array is in ascending order, insertion sort makes N - 1 compares and 0 exchanges.
+  * Worst case. If the array is in descending order (and no duplicates), insertion sort makes ~ ½ N 2 compares and ~ ½ N 2 exchanges
