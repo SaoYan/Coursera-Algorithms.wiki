@@ -20,6 +20,7 @@
     * [2.1.4 Java generics (泛型)](#2_1_4)
     * [2.1.5 Iteration](#2_1_5)
   * [2.2 Elementary Sorts](#2_2)
+    * [2.2.1 Introduction](#2_2_1)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -492,3 +493,91 @@ for (String s : stack) /*which means: for each s in stack*/
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_24.png)
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
+
+<h3 id="2_2_1">2.2.1 Introduction</h3>
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_25.png)
+
+1. Callbacks: roadmap  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_26.png)
+
+2. Callbacks: example - sort an array of Dates
+```
+// Define Date class
+public class Date implements Comparable<Date> {
+  private final int year, month, day;
+
+  public Date(int y, int m, int d) {
+    year  = y;
+    month = m;
+    day   = d;
+  }
+
+  public void display() {
+    System.out.printf("\nyear: %d month: %02d day: %02d\n", year, month, day);
+  }
+
+  public int compareTo(Date date) {
+    if (this.year < date.year) return -1;
+    if (this.year > date.year) return 1;
+    if (this.month < date.month) return -1;
+    if (this.month > date.month) return 1;
+    if (this.day < date.day) return -1;
+    if (this.day > date.day) return 1;
+    return 0;
+  }
+}
+
+// Define API & client use API to sort
+public class SortSimpleDemo {
+  public static void sort(Comparable[] a) {
+    for (int i = 0; i < a.length; i++) {
+      int min = i;
+      for (int j = i+1; j < a.length; j++) {
+        if (less(a, j, min))
+          min = j;
+      }
+      exchange(a, i, min);
+    }
+  }
+
+  public static boolean isSorted(Comparable[] a) {
+    for (int i = 1; i < a.length; i++) {
+      if (less(a, i, i-1))
+        return false;
+    }
+    return true;
+  }
+
+  private static boolean less(Comparable[] a, int i, int j) {
+    // retun true if a[i] is less than a[j]
+    return (a[i].compareTo(a[j]) < 0);
+  }
+
+  private static void exchange(Comparable[] a, int i, int j) {
+    // exchange the ith and the jth elements in a
+    Comparable temp = a[i];
+    a[i] = a[j];
+    a[j] = temp;
+  }
+
+  public static void main(String[] args) {
+    Date dates[] = {new Date(2018,7,12), new Date(1996,5,31), new Date(1970,10,1), new Date(2018,9,11)};
+
+    System.out.println("\nOriginal Array:");
+    for (int i = 0; i < dates.length; i ++) {
+      dates[i].display();
+    }
+
+    SortSimpleDemo.sort(dates);
+
+    System.out.println("\nSorted Array:");
+    for (int i = 0; i < dates.length; i ++) {
+      dates[i].display();
+    }
+
+    System.out.println("\nIs the array sorted?");
+    System.out.println(SortSimpleDemo.isSorted(dates));
+  }
+}
+```
