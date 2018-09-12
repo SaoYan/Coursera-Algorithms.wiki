@@ -21,6 +21,7 @@
     * [2.1.5 Iteration](#2_1_5)
   * [2.2 Elementary Sorts](#2_2)
     * [2.2.1 Introduction](#2_2_1)
+    * [2.2.2 Selection Sort](#2_2_2)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -581,3 +582,12 @@ public class SortSimpleDemo {
   }
 }
 ```
+
+<h3 id="2_2_2">2.2.2 Selection Sort</h3>
+
+* In iteration i, find index min of smallest remaining entry.
+* Swap a[i] and a[min].  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_27.png)
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_28.png)  
+* Running time is insensitive to input. Quadratic time, even if input is sorted
