@@ -638,4 +638,24 @@ A: Insertion sort, with stride length h.
 
 * Analysis  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_36.png)  
-**Accurate model has not yet been discovered (!)**
+**Accurate model has not yet been discovered (!)**  
+
+<h3 id="2_2_5">2.2.5 Shuffling</h3>   
+**Goal** Rearrange array so that result is a uniformly random permutation.  
+
+1. Shuffle sort  
+* Generate a random real number for each array entry  
+* Sort the array using the real numbers as keys  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_37.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_38.png)  
+
+2. Knuth shuffling  
+
+The drawback of shuffle sort: need to pay cost of sort operation.  
+
+We can do better.
+
+* In iteration i, pick integer r between 0 and i uniformly at random.
+* Swap a[i] and a[r].  
+
+*Proposition:* Knuth shuffling algorithm produces a uniformly random permutation of the input array in linear time.
