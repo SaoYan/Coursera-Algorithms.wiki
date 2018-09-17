@@ -629,4 +629,12 @@ A: Insertion sort, with stride length h.
   * *Powers of two:* 1, 2, 4, 8, 16, 32, ...  --> No!! (not comparing elements in even positions with elements in the odd positions until the 1-sort, which means performance can be bad)  
   * *Powers of two minus one (Shell's original idea):* 1, 3, 7, 15, 31, 63, ...
   * *3x + 1 (Donald Knuth, 1960s):* 1, 4, 13, 40, 121, 364, ...
-  * *merging of (9⨉4^i)–(9⨉2^i)+1 and 4^i–(3⨉2^i)+1 (Robert Sedgewick):*  1, 5, 19, 41, 109, 209, 505, 929, 2161, 3905, ... 
+  * *merging of (9⨉4^i)–(9⨉2^i)+1 and 4^i–(3⨉2^i)+1 (Robert Sedgewick):*  1, 5, 19, 41, 109, 209, 505, 929, 2161, 3905, ...   
+**Finding the best increment sequence is still an open problem!**  
+
+* Implementation  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_35.png)    
+
+* Analysis  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_36.png)  
+**Accurate model has not yet been discovered (!)**
