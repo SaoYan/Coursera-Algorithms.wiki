@@ -23,6 +23,9 @@
     * [2.2.1 Introduction](#2_2_1)
     * [2.2.2 Selection Sort](#2_2_2)
     * [2.2.3 Insertion Sort](#2_2_3)
+    * [2.2.4 Shellsort](#2_2_4)
+    * [2.2.5 Shuffling](#2_2_5)
+    * [2.2.6 Convex Hull](#2_2_6)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -606,3 +609,24 @@ public class SortSimpleDemo {
 
 More discussion: what about partially-sorted arrays?  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_31.png)  
+
+<h3 id="2_2_4">2.2.4 Shellsort</h3>  
+
+1. h-sorted array   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_32.png)  
+
+Q: How to h-sort an array?   
+A: Insertion sort, with stride length h.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_33.png)  
+
+2. Shelsort  
+
+* Intuition   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_34.png)  
+**NOTE** The proof of this face is more subtle than you'd think!  
+
+* Which increment sequence to use?    
+  * *Powers of two:* 1, 2, 4, 8, 16, 32, ...  --> No!! (not comparing elements in even positions with elements in the odd positions until the 1-sort, which means performance can be bad)  
+  * *Powers of two minus one (Shell's original idea):* 1, 3, 7, 15, 31, 63, ...
+  * *3x + 1 (Donald Knuth, 1960s):* 1, 4, 13, 40, 121, 364, ...
+  * *merging of (9⨉4^i)–(9⨉2^i)+1 and 4^i–(3⨉2^i)+1 (Robert Sedgewick):*  1, 5, 19, 41, 109, 209, 505, 929, 2161, 3905, ... 
