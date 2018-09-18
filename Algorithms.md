@@ -26,6 +26,9 @@
     * [2.2.4 Shellsort](#2_2_4)
     * [2.2.5 Shuffling](#2_2_5)
     * [2.2.6 Convex Hull](#2_2_6)
+* [Week 3](#week_3)
+  * [3.1 Mergesort](#3_1)
+  * [3.2 Quicksort](#3_2)
 
 <h1 id="week_1">Week 1</h1>
 
@@ -665,4 +668,14 @@ We can do better.
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_39.png)  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_40.png)   
 
-<h3 id="2_2_6">2.2.6 Convex Hull</h3>  
+<h3 id="2_2_6">2.2.6 Convex Hull</h3>    
+
+This is an application of sorting in the field of computational geometry.   
+
+See slides for details.  
+
+<h1 id="week_3">Week 3</h1>  
+
+<h2 id="3_1">3.1 Mergesort</h2>  
+
+<h2 id="3_2">3.2 Quicksort</h2>
