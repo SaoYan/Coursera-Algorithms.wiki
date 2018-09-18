@@ -658,4 +658,11 @@ We can do better.
 * In iteration i, pick integer r between 0 and i uniformly at random.
 * Swap a[i] and a[r].  
 
-*Proposition:* Knuth shuffling algorithm produces a uniformly random permutation of the input array in linear time.
+*Proposition:* Knuth shuffling algorithm produces a uniformly random permutation of the input array in linear time.  
+
+3. Case study  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_39.png)  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_40.png)   
+
+<h3 id="2_2_6">2.2.6 Convex Hull</h3>  
