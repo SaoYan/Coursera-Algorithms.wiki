@@ -91,7 +91,9 @@ Comparators: a Java mechanism that helps us sort the same data on different sort
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_14.png)   
 
-Modify [the demo in last week](https://github.com/SaoYan/Coursera-Algorithms/wiki/Algorithms-Week-2#2_2_1).  
+Review [the demo in last week](https://github.com/SaoYan/Coursera-Algorithms/wiki/Algorithms-Week-2#2_2_1): sort an array of Date objects, implementing *Comparable* interface.   
+
+Modify with *Comparator* interface: [code is here.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_3/ComparatorDemo)     
 
 ```
 
