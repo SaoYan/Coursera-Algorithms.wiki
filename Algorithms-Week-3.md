@@ -1,6 +1,8 @@
 * [3.1 Mergesort](#3_1)
-  * [3.1.1 Basic Mergesort](#3_1_1)
+  * [3.1.1 Mergesort (Basic Ideas and Recursive Implementation)](#3_1_1)
   * [3.1.2 Bottom-up Mergesort](#3_1_2)
+  * [3.1.3 Sorting Complexity](#3_1_3)
+  * [3.1.4 Comparators](#3_1_4)
 * [3.2 Quicksort](#3_2)
 
 A wonderful online demo: [https://www.toptal.com/developers/sorting-algorithms](https://www.toptal.com/developers/sorting-algorithms)  
@@ -9,7 +11,7 @@ A wonderful online demo: [https://www.toptal.com/developers/sorting-algorithms](
 
 <h2 id="3_1">3.1 Mergesort</h2>   
 
-<h3 id="3_1_1">3.1.1 Basic Mergesort</h3>  
+<h3 id="3_1_1">3.1.1 Mergesort (Basic Ideas and Recursive Implementation)</h3>  
 
 The basic idea is simple  
 * Divide array into two halves.  
@@ -72,5 +74,27 @@ If the biggest item in first half <= the smallest item in second half, then it i
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_10.png)   
 
 <h3 id="3_1_2">3.1.2 Bottom-up Mergesort</h3>   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_11.png)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_12.png)   
+
+<h3 id="3_1_3">3.1.3 Sorting Complexity</h3>   
+
+Read the slides!  
+
+<h3 id="3_1_4">3.1.4 Comparators</h3>  
+
+Comparators: a Java mechanism that helps us sort the same data on different sort keys  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_13.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_14.png)   
+
+Modify [the demo in last week](https://github.com/SaoYan/Coursera-Algorithms/wiki/Algorithms-Week-2#2_2_1).  
+
+```
+
+```
 
 <h2 id="3_2">3.2 Quicksort</h2>
