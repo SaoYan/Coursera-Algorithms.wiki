@@ -161,11 +161,11 @@ Mergesort is stable as long as the merge operation is stable. Whether that opera
 
 * Best case   
 
-In the best case Quick Sort will divide everything exactly in half. Number of compares is * ~ N lg N*.   
+In the best case Quick Sort will divide everything exactly in half. Number of compares is ~*N lg N*.   
 
 * Worst case  
 
-In the worst case the random shuffle puts the items exactly in order. Number of compares is * ~ 1/2 N^2*. It's extremely unlikely to happen as long as we shuffled randomly.   
+In the worst case the random shuffle puts the items exactly in order. Number of compares is ~*1/2 N^2*. It's extremely unlikely to happen as long as we shuffled randomly.   
 
 * Average-case analysis  
 
