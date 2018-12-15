@@ -5,6 +5,7 @@
   * [3.1.4 Comparators](#3_1_4)
   * [3.1.5 Stability](#3_1_5)
 * [3.2 Quicksort](#3_2)
+  * [3.2.1 Quicksort Overview](#3_2_1)
 
 A wonderful online demo: [https://www.toptal.com/developers/sorting-algorithms](https://www.toptal.com/developers/sorting-algorithms)  
 
@@ -120,4 +121,76 @@ Modify with *Comparator* interface: [code is here.](https://github.com/SaoYan/Co
 
 Mergesort is stable as long as the merge operation is stable. Whether that operation is going to be stable depends on how we code it. In our code, if the two keys are equal, it takes from the left subarray so that it will preserve the relative order.
 
-<h2 id="3_2">3.2 Quicksort</h2>
+<h2 id="3_2">3.2 Quicksort</h2>  
+
+<h3 id="3_2_1">3.2.1 Quicksort Overview</h3>    
+
+1. Basic idea  
+* **Shuffle** the array.   
+* **Partition** so that, for some j  
+  * entry a[j] is in place   
+  * no larger entry to the left of j   
+  * no smaller entry to the right of j   
+* Sort each piece recursively.  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_19.png)   
+
+2. Partition Operation   
+
+[Here is an animation of partition](http://www.cs.armstrong.edu/liang/animation/web/QuickSortPartition.html)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_20.png)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_21.png)    
+
+3. Quicksort implementation  
+
+* Java code  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_22.png)   
+
+* Trace  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_23.png)   
+
+4. Notes about Implementation Details   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_27.png)    
+
+5. Analysis   
+
+* Best case   
+
+In the best case Quick Sort will divide everything exactly in half. Number of compares is *~ N lg N*.   
+
+* Worst case  
+
+In the worst case the random shuffle puts the items exactly in order. Number of compares is *~ 1/2 N^2*. It's extremely unlikely to happen as long as we shuffled randomly.   
+
+* Average-case analysis  
+
+Refer to the slides for detailed proof.
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_24.png)   
+
+* Memory  
+
+**A sorting algorithm is in-place if it uses ≤ c log N extra memory.**    
+(Insertion sort, selection sort, shellsort are in-place; mergesort is not in-place)   
+Quicksort is in-place.  
+
+* Stability  
+
+Quicksort is not stable since it involves long-range exchanges.   
+
+6. Pracice Improvements   
+
+* (Like mergesort) Insertion sort small subarrays.   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_25.png)    
+
+* Median of sample   
+
+Try to estimate the partitioning element to be near the middle rather than just arbitrarily use the first element. One thing that we can do is **sample the items, and then take a median of the sample**. This is actually not worth the cost for enlarged samples, but for three it's worthwhile, slightly reducing the number of compares.   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_26.png)      
