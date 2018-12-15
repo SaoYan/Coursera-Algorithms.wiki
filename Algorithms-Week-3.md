@@ -3,6 +3,7 @@
   * [3.1.2 Bottom-up Mergesort](#3_1_2)
   * [3.1.3 Sorting Complexity](#3_1_3)
   * [3.1.4 Comparators](#3_1_4)
+  * [3.1.5 Stability](#3_1_5)
 * [3.2 Quicksort](#3_2)
 
 A wonderful online demo: [https://www.toptal.com/developers/sorting-algorithms](https://www.toptal.com/developers/sorting-algorithms)  
@@ -95,8 +96,28 @@ Review [the demo in last week](https://github.com/SaoYan/Coursera-Algorithms/wik
 
 Modify with *Comparator* interface: [code is here.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_3/ComparatorDemo)     
 
-```
+<h3 id="3_1_5">3.1.5 Stability</h3>   
 
-```
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_15.png)  
+
+**Note:** stability statement depends on the implementation!   
+* less() rather than less_or_equal()   
+* (Merging operation in mergesort) Takes from left subarray if equal keys.   
+
+1. Insertion sort is stable     
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_16.png)    
+
+2. Selection sort is not stable     
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_17.png)   
+
+3. Shellsort is not stable     
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_18.png)   
+
+4. Mergesort is stable   
+
+Mergesort is stable as long as the merge operation is stable. Whether that operation is going to be stable depends on how we code it. In our code, if the two keys are equal, it takes from the left subarray so that it will preserve the relative order.
 
 <h2 id="3_2">3.2 Quicksort</h2>
