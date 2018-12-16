@@ -57,7 +57,25 @@ Solution: binary heap (4.1.2).
 
 * Deletion-max operation   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_10.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_10.png)  
+
+6. Binary heap: Java implementation    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_11.png)    
+
+7. Priority queues implementation cost summary  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_12.png)   
+
+8. Binary heap considerations (more details in the following lectures...)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_13.png)   
+
+* Immutability: implementing in Java  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_14.png)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_15.png)   
 
 <h2 id="4_2">4.2 Elementary Symbol Tables</h2>   
 
