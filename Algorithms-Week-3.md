@@ -6,6 +6,10 @@
   * [3.1.5 Stability](#3_1_5)
 * [3.2 Quicksort](#3_2)
   * [3.2.1 Quicksort Overview](#3_2_1)
+  * [3.2.2 Selection](#3_2_2)
+  * [3.2.3 Duplicate keys](#3_2_3)
+  * [3.2.4 System sorts](#3_2_4)
+  * [3.2.5 Sorting Summary](#3_2_5)
 
 A wonderful online demo: [https://www.toptal.com/developers/sorting-algorithms](https://www.toptal.com/developers/sorting-algorithms)  
 
@@ -193,4 +197,53 @@ Quicksort is not stable since it involves long-range exchanges.
 
 Try to estimate the partitioning element to be near the middle rather than just arbitrarily use the first element. One thing that we can do is **sample the items, and then take a median of the sample**. This is actually not worth the cost for enlarged samples, but for three it's worthwhile, slightly reducing the number of compares.   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_26.png)      
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_26.png)   
+
+<h3 id="3_2_2">3.2.2 Selection</h3>    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_28.png)   
+
+Use partition to solve this problem: refer to the slides~   
+
+<h3 id="3_2_3">3.2.3 Duplicate Keys</h3>    
+
+Q: What will happen when we have a huge array with a small number of key values (i.e. there are lots of duplicate keys)?   
+A: Quicksort goes **quadratic** unless partitioning stops on equal keys!   
+
+Modification of quick sort: quick sort with 3-way partition    
+
+1. 3-way partitioning   
+
+Partition array into 3 parts so that:   
+* Entries between lt and gt equal to partition item v.    
+* No larger entries to left of lt.   
+* No smaller entries to right of gt.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_29.png)   
+
+How to implement:  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_30.png)   
+
+2. Quicksort with 3-way partitioning - Java Implementation
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_31.png)    
+
+<h3 id="3_2_4">3.2.4 System Sorts</h3>   
+
+1. Java system sorts  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_32.png)   
+
+Q: Why does Arrays.sort() in Java use mergesort instead of quicksort when sorting reference types?   
+A: (1) stability (2) *N log N* guaranteed performance  
+
+2. Which algorithm to use?   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_33.png)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_34.png)     
+
+<h3 id="3_2_5">3.2.5 Sorting Summary</h3>    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_35.png)   
