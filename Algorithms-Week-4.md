@@ -1,6 +1,8 @@
 * [4.1 Priority Queues](#4_1)  
   * [4.1.1 API and elementary implementations](#4_1_1)
   * [4.1.2 Binary Heaps](#4_1_2)
+  * [4.1.3 Heapsort](#4_1_3)
+  * [4.1.4 Event-driven Simulation](#4_1_4)
 * [4.2 Elementary Symbol Tables](#4_2)  
 * [4.3 Binary Search Trees](#4_3)  
 
@@ -76,6 +78,30 @@ Solution: binary heap (4.1.2).
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_14.png)   
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_15.png)   
+
+<h3 id="4_1_3">4.1.3 Heapsort</h3>   
+
+1. Java implementation   
+
+* First step: Create max-heap   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_16.png)   
+
+* Second step: sortdown  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_17.png)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_18.png)   
+
+2. Analysis  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_19.png)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_20.png)   
+
+<h3 id="4_1_4">4.1.4 Event-driven Simulation</h3>  
+
+Read the slides~  
 
 <h2 id="4_2">4.2 Elementary Symbol Tables</h2>   
 
