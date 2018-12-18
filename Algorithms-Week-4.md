@@ -4,7 +4,9 @@
   * [4.1.3 Heapsort](#4_1_3)
   * [4.1.4 Event-driven Simulation](#4_1_4)
 * [4.2 Elementary Symbol Tables](#4_2)  
-  * [4.2.1 Symbol Table API](#4_2_1)
+  * [4.2.1 Symbol Table - Elementary APIs](#4_2_1)
+  * [4.2.2 Symbol Table - Elementary Implementations](#4_2_2)
+  * [4.2.3 Ordered Symbol Table - APIs](#4_2_3)
 * [4.3 Binary Search Trees](#4_3)  
 
 <h1 id="week_4">Week 4</h1>    
@@ -106,7 +108,7 @@ Read the slides~
 
 <h2 id="4_2">4.2 Elementary Symbol Tables</h2>   
 
-<h3 id="4_2_1">4.2.1 Symbol Table API</h3>   
+<h3 id="4_2_1">4.2.1 Symbol Table - Elementary APIs</h3>   
 
 1. Symbol tables concepts   
 
@@ -131,5 +133,30 @@ Read the slides~
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_26.png)    
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_27.png)    
+
+<h3 id="4_2_2">4.2.2 Symbol Table - Elementary Implementations</h3>    
+
+1. Sequential search in a linked list   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_28.png)  
+
+2. Binary search in an ordered array  
+
+* Data structure: Maintain two ordered arrays, one for keys (*k*) and the other for values (*v*).    
+* **Search**: find the index (*i*) associated with the key in array *k* --> get the value *v[i]*.    
+* **Insert**: need to shift all greater keys over (as the array is ordered).    
+
+3. Running time analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_29.png)   
+
+<h3 id="4_2_3">4.2.3 Ordered Symbol Table - APIs</h3>    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_30.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_31.png)   
+
+**How to implement all the methods efficiently?**   
+**Binary Search Trees!**   
 
 <h2 id="4_3">4.3 Binary Search Trees</h2>   
