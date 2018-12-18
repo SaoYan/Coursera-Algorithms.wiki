@@ -4,6 +4,7 @@
   * [4.1.3 Heapsort](#4_1_3)
   * [4.1.4 Event-driven Simulation](#4_1_4)
 * [4.2 Elementary Symbol Tables](#4_2)  
+  * [4.2.1 Symbol Table API](#4_2_1)
 * [4.3 Binary Search Trees](#4_3)  
 
 <h1 id="week_4">Week 4</h1>    
@@ -104,5 +105,31 @@ Solution: binary heap (4.1.2).
 Read the slides~  
 
 <h2 id="4_2">4.2 Elementary Symbol Tables</h2>   
+
+<h3 id="4_2_1">4.2.1 Symbol Table API</h3>   
+
+1. Symbol tables concepts   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_21.png)   
+
+2. Basic APIs   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_22.png)    
+
+3. Conventions   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_23.png)   
+
+4. Keys and values   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_24.png)    
+
+5. Equality test  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_25.png)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_26.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_27.png)    
 
 <h2 id="4_3">4.3 Binary Search Trees</h2>   
