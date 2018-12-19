@@ -226,11 +226,7 @@ In each node, we store the number of nodes in the subtree rooted at that node; t
 
 5. Inorder traversal   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_44.png)    
-
-**Summary**   
-
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_45.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_44.png)       
 
 <h3 id="4_3_4">4.3.4 Deletion Operation</h3>   
 
@@ -267,5 +263,7 @@ To delete a node with key k: search for node t containing key k.
 After a sufficiently long sequence of random inserts and the deletes, the height of the tree becomes square root of n, not log n. Square root it much bigger than log (unacceptable performance!)   
 
 **Stay tuned~**    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_45.png)   
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_52.png)
