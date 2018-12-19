@@ -2,34 +2,34 @@ Basic notes on Java programming
 This note is for my own use. It is not meant to provide a comprehensive introduction.
 
 * [2018.4.12](#20180412)
-  * [Arrays](#arrays)
-  * [Static or not?](#static)
-    * [Java static variable](#static_var)
-    * [Java static method](#static_method)
-  * [Designing and Implementing abstract data types](#adt)
-    * [Scope](#scope)
-    * [Equality](#equality)
-    * [Exceptions and Errors](#error)
-    * [Assertions](#assert)
+  * [Arrays](#1_1)
+  * [Static or not?](#1_2)
+    * [Java static variable](#1_2_1)
+    * [Java static method](#1_2_2)
+  * [Designing and Implementing abstract data types](#1_3)
+    * [Scope](#1_3_1)
+    * [Equality](#1_3_2)
+    * [Exceptions and Errors](#1_3_3)
+    * [Assertions](#1_3_4)
 * [2018.4.13](#20180413)
-  * [Subclass v.s. Subtype](#sub)
-  * [Class](#class)
-  * [Abstract Class](#abclass)
-  * [Interface](#interface)
-    * [Declare an Interface](#declare_interface)
-    * [Implementing an Interface](#implement_interface)
-    * [Implementing Multiple Interfaces](#implement_multiple_interface)
-    * [Default Method in Interface](#interface_default_method)
-    * [Static Method in Interface](#interface_static_method)
-    * [Interface inheritance](#interface_inheritance)
+  * [Subclass v.s. Subtype](#2_1)
+  * [Class](#2_2)
+  * [Abstract Class](#2_3)
+  * [Interface](#2_4)
+    * [Declare an Interface](#2_4_1)
+    * [Implementing an Interface](#2_4_2)
+    * [Implementing Multiple Interfaces](#2_4_3)
+    * [Default Method in Interface](#2_4_4)
+    * [Static Method in Interface](#2_4_5)
+    * [Interface inheritance](#2_4_6)
 * [2018.4.14](#20180414)
-  * [Encapsulation](#encapsulation)
-  * [Inheritance](#inheritance)
-  * [Polymorphism](#polymorphism)
+  * [Encapsulation](#3_1)
+  * [Inheritance](#3_2)
+  * [Polymorphism](#3_3)
 
 <h1 id="20180412">2018.4.12</h1>
 
-<h2 id="arrays">Arrays</h2>
+<h2 id="1_1">Arrays</h2>
 
 * Long form code  
 ```
@@ -60,9 +60,9 @@ int[] b = a;
 b[0] = 25; // a[0] is also 25
 ```
 
-<h2 id="static">Static or not?</h2>
+<h2 id="1_2">Static or not?</h2>
 
-<h3 id="static_var">Java static variable</h3>
+<h3 id="1_2_1">Java static variable</h3>
 
 * The static variable can be used to refer the common property of all objects (that is not unique for each object).
 * The static variable gets memory only once in class area at the time of class loading.
@@ -99,7 +99,7 @@ public class Student
 In this case with static variable, the memory look like:  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_1.jpg)
 
-<h3 id="static_method">Java static method</h3>
+<h3 id="1_2_2">Java static method</h3>
 
 properties of static methods:  
 * Static methods belong to the class rather than object of a class.  
@@ -112,7 +112,7 @@ Restrictions of static methods:
 
 Generally speaking, you can ask yourself **"Does it make sense to call this method, even if no objects has been constructed yet?"** If so, it should definitely be static.
 
-<h2 id="adt">Designing and Implementing abstract data types</h2>
+<h2 id="1_3">Designing and Implementing abstract data types</h2>
 
 ADTs can be implemented with a Java class consisting the following contents.
 1. Instance variables
@@ -129,7 +129,7 @@ ADTs can be implemented with a Java class consisting the following contents.
   * ***public*** or ***private***  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_2.jpg)  
 
-<h3 id="scope">Scope</h3>
+<h3 id="1_3_1">Scope</h3>
 
 Instance methods use three kinds of variables.
 * parameter variables: specified in the method signature and initialized with client values when the method is called; **Scope: the entire method**
@@ -137,7 +137,7 @@ Instance methods use three kinds of variables.
 * instance variables: whenever there is an ambiguity, you can use the *this* prefix to identify instance variables; **Scope: the entire class**  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_3.jpg)  
 
-<h3 id="equality">Equality</h3>
+<h3 id="1_3_2">Equality</h3>
 
 Every Java type inherits the method *equals()* from *Object*. When we define our own data types we need to override *equals()*. There are some convention about *equals()* method in Java.    
 1. *equals()* must be an equivalence relation:
@@ -147,7 +147,7 @@ Every Java type inherits the method *equals()* from *Object*. When we define our
 2. Consistent: multiple invocations of x.equals(y) consistently return the same value, provided neither object is modified.
 3. Not null: x.equals(null) returns false.
 
-<h3 id="error">Exceptions and Errors</h3>
+<h3 id="1_3_3">Exceptions and Errors</h3>
 
 Some commonly seen exceptions and errors:
 * ArithmeticException. Thrown when an exceptional arithmetic condition (such as integer division by zero) occurs.
@@ -160,7 +160,7 @@ You can also create your own exceptions. The simplest kind is a *RuntimeExceptio
 throw new RuntimeException("Error message here.");
 ```
 
-<h3 id="assert">Assertions</h3>
+<h3 id="1_3_4">Assertions</h3>
 
 Assertions are boolean expressions which verify assumptions that we make within code we develop. If the expression is false, the program will terminate and report an error message.  
 By default, assertions are disabled. You can enable them from the command line by using the *-enableassertions* flag (*-ea* for short).  
@@ -172,7 +172,7 @@ By default, assertions are disabled. You can enable them from the command line b
 
 <h1 id="20180413">2018.4.13</h1>
 
-<h2 id="sub">Subclass v.s. Subtype</h2>
+<h2 id="2_1">Subclass v.s. Subtype</h2>
 
 1. What is "type"?  
 When we say that the number 5 is of **type** integer, we are stating the following aspects:
@@ -216,11 +216,11 @@ class Set, inheriting from: List
 ```
 *Set of integers* is a **subclass** of *List of Integers*, but is not a **subtype**, because the definition of the method *extend()* has been changed (override).
 
-<h2 id="class">Class</h2>
+<h2 id="2_2">Class</h2>
 
-<h2 id="abclass">Abstract Class</h2>
+<h2 id="2_3">Abstract Class</h2>
 
-<h2 id="interface">Interface</h2>
+<h2 id="2_4">Interface</h2>
 
 Usually, a Java interface cannot contain an implementation of the methods, only the signature (name, parameters and exceptions) of the method. Java interface is a way to achieve **polymorphism**.   
 
@@ -228,7 +228,7 @@ Q: what is the relationship between classes and interfaces?
 A:  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Java_figure_4.jpg)
 
-<h3 id="declare_interface">Declare an Interface</h3>
+<h3 id="2_4_1">Declare an Interface</h3>
 
 An interface is declared using the *interface* keyword. Here we declare two interfaces.  
 ```
@@ -249,7 +249,7 @@ System.out.println(Speak_1.hello);
 ```
 Note that in most cased **it does not makes sense to place variables in an interface**. Here we just use *Speak_1* as an example.  
 
-<h3 id="implement_interface">Implementing an Interface</h3>
+<h3 id="2_4_2">Implementing an Interface</h3>
 
 The methods of an interface need to be implemented by some class before you can access it. A class that implements an interface must implement all the methods declared in the interface. The methods must have the exact same signature as declared in the interface.  
 ```
@@ -269,7 +269,7 @@ speak.sayHello();
 ```
 You cannot create instances of a Java interface by itself. You must always create an instance of some class that implements the interface.
 
-<h3 id="implement_multiple_interface">Implementing Multiple Interfaces</h3>
+<h3 id="2_4_3">Implementing Multiple Interfaces</h3>
 
 A Java class can implement multiple Java interfaces. In that case the class must implement all the methods declared in all the interfaces implemented.
 ```
@@ -288,7 +288,7 @@ public class Person
 }
 ```
 
-<h3 id="interface_default_method">Default Method in Interface</h3>
+<h3 id="2_4_4">Default Method in Interface</h3>
 
 Q: Is it really true that Java interfaces cannot contain an implementation of the methods?  
 A: Not exactly.  
@@ -310,7 +310,7 @@ public interface Speak_2
 }
 ```
 
-<h3 id="interface_static_method">Static Method in Interface</h3>
+<h3 id="2_4_5">Static Method in Interface</h3>
 
 Since Java 8, static methods are allowed in interfaces.  
 ```
@@ -329,7 +329,7 @@ Then we can invoke *sayMorning()* without an interface instance.
 Speak_2.sayMorning();
 ```
 
-<h3 id="interface_inheritance">Interface inheritance</h3>
+<h3 id="2_4_6">Interface inheritance</h3>
 
 It is possible for a Java interface to inherit from another Java interface, using the *extends* keyword.  
 ```
