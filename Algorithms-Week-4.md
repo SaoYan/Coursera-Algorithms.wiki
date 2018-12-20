@@ -76,7 +76,7 @@ Solution: binary heap (4.1.2).
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_12.png)   
 
-8. Binary heap considerations (more details in the following lectures...)   
+8. Binary heap considerations   
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_4_13.png)   
 
