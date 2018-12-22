@@ -44,10 +44,48 @@ Two collision resolution methods: separate chaining ([6.1.2](#6_1_2)), linear pr
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_10.png)    
 
-<h3 id="6_1_2">6.1.2 Separate chaining</h3>   
+4. Uniform hashing assumption   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_14.png)   
+
+<h3 id="6_1_2">6.1.2 Separate chaining</h3>    
+
+1. Basic idea   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_11.png)   
+
+2. Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_12.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_13.png)   
+
+3. Analysis  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_15.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_16.png)    
+
+Hashing is preferred:  
+* for short keys where the hash function is easy to compute    
+* where we don't need ordered symbol table operations    
 
 <h3 id="6_1_3">6.1.3 Linear probing</h3>   
 
+1. Basic idea    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_17.png)    
+
+2. Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_18.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_19.png)   
+
+3. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_20.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_21.png)   
+
 <h3 id="6_1_4">6.1.4 Hash table context</h3>   
+
+Read the slides.   
 
 <h2 id="6_2">6.2 Symbol Table Applications</h2>    
