@@ -187,6 +187,12 @@ Very similar to searching in a normal BST. (For example: rect lies at the left o
 
 * Nearest neighbor search in a 2d tree   
 
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_5/NN_2d_tree.MOV).   
+**Note how to cut out the subtrees that cannot contain closer points.**    
+The following animation may help to understand.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/NN_2DTree_animation.gif)   
+
 <h3 id="5_2_4">5.2.4 Interval search trees</h3>    
 
 <h3 id="5_2_5">5.2.5 Rectangle intersection</h3>    
