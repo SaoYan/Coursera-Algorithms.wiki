@@ -79,6 +79,53 @@ During the construction of a tree, or during an insertion operation, sometimes w
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_10.png)   
 
+* Right rotation  
+In order to get the insertion done properly we sometimes need to take a left-leaning red link and *temporarily* make it lean right.      
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_12.png)    
+
+* Color flip   
+
+Sometimes during the insertion, we might wind up with a node that's got two red links coming out of it. That's corresponds precisely to our temporary 4-node when we're doing 2-3 trees. To split the 4-node, all we need to do is change colors (not need to change any links!)   
+
+*Before flip*   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_13.png)   
+
+*Code*    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_15.png)   
+
+*After flip*    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_14.png)    
+
+5. Insertion   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_16.png)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_17.png)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_18.png)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_19.png)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_20.png)   
+
+**Java Implementation**  
+
+The key to understanding this code is to realize that the same code handles all of the cases by *reducing one case to another*.   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_21.png)  
+
+6. Analysis    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_22.png)    
+
+**Symbol Table implementations: summary**    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_23.png)   
+
 <h3 id="5_1_3">5.1.3 B-trees</h3>  
 
 <h2 id="5_2">5.2 Geometric Applications</h2>    
