@@ -147,7 +147,7 @@ Read the slides and refer to the [lecture video](https://github.com/SaoYan/Cours
 
 <h3 id="5_2_3">5.2.3 KD-trees</h3>    
 
-*KD* represents K-dimensional   
+*KD* represents K-dimensional. In this lecture we consider 2D case.   
 
 1. Model and APIs   
 
@@ -176,9 +176,14 @@ Recursively partition plane into two half-planes.
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_31.png)   
 
-5. Applications   
+5. Case study    
 
 * Range search in a 2d tree   
+
+Very similar to searching in a normal BST. (For example: rect lies at the left of node 1, so go to the left link...)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_32.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_33.png)  
 
 * Nearest neighbor search in a 2d tree   
 
