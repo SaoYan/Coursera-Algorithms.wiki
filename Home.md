@@ -20,3 +20,6 @@
 * Week 5  
   * Balanced Search Trees   
   * Geometric Applications  
+* Week 6  
+  * Hash Tables  
+  * Symbol Table Applications  
