@@ -25,7 +25,7 @@
 
 2. 2-3 tree construction  
 
-Watch the demo in the video!    
+[lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_5/2-3-tree.mp4)  Watch the demo in the video!    
 
 3. Analysis   
 
