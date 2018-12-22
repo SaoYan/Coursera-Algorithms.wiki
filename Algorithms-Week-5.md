@@ -137,6 +137,10 @@ Read the slides and refer to the [lecture video](https://github.com/SaoYan/Cours
 
 <h2 id="5_2">5.2 Geometric Applications</h2>    
 
+**Overview**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_42.png)   
+
 <h3 id="5_2_1">5.2.1 1d range search</h3>    
 
 Read the slides.   
@@ -195,4 +199,36 @@ The following animation may help to understand.
 
 <h3 id="5_2_4">5.2.4 Interval search trees</h3>    
 
+1. Model and APIs   
+
+**Nondegeneracy assumption:** No two intervals have the same left endpoint.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_34.png)     
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_35.png)     
+
+2. Interval search trees representation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_36.png)   
+
+3. Insertion    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_37.png)   
+
+4. Search   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_38.png)   
+
+**Correctness**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_39.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_40.png)   
+
+5. Analysis   
+
+**Implementation** Use a red-black BST to guarantee performance.   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_41.png)   
+
 <h3 id="5_2_5">5.2.5 Rectangle intersection</h3>    
+
+Read the slides.  
