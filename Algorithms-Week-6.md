@@ -4,6 +4,10 @@
   * [6.1.3 Linear probing](#6_1_3)  
   * [6.1.4 Hash table context](#6_1_4)  
 * [6.2 Symbol Table Applications](#6_2)   
+  * 6.2.1 Sets  
+  * 6.2.2 Dictionary clients  
+  * 6.2.3 Indexing clients  
+  * 6.2.4 Sparse vectors   
 
 
 <h1 id="week_6">Week 6</h1>      
@@ -86,6 +90,10 @@ Hashing is preferred:
 
 <h3 id="6_1_4">6.1.4 Hash table context</h3>   
 
-Read the slides.   
+For more details, read the slides and refer to the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_6/hash_tables_context.mp4).   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_6_22.png)   
 
 <h2 id="6_2">6.2 Symbol Table Applications</h2>    
+
+Read the slides.   
