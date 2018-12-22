@@ -3,6 +3,11 @@
   * [5.1.2 Left-leaning red black BSTs](#5_1_2)  
   * [5.1.3 B-trees](#5_1_3)  
 * [5.2 Geometric Applications](#5_2)   
+  * [5.2.1 1d range search](#5_2_1)  
+  * [5.2.2 Line segment intersection](5_2_2)  
+  * [5.2.3 KD-trees](#5_2_3)   
+  * [5.2.4 Interval search trees](#5_2_4)  
+  * [5.2.5 Rectangle intersection](#5_2_5)
 
 
 <h1 id="week_5">Week 5</h1>      
@@ -126,6 +131,57 @@ The key to understanding this code is to realize that the same code handles all 
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_23.png)   
 
-<h3 id="5_1_3">5.1.3 B-trees</h3>  
+<h3 id="5_1_3">5.1.3 B-trees</h3>    
+
+Read the slides and refer to the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_5/B-trees.mp4).      
 
 <h2 id="5_2">5.2 Geometric Applications</h2>    
+
+<h3 id="5_2_1">5.2.1 1d range search</h3>    
+
+Read the slides.   
+
+<h3 id="5_2_2">5.2.2 Line segment intersection</h3>    
+
+Read the slides and refer to the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_5/line_segment_intersection.mp4).    
+
+<h3 id="5_2_3">5.2.3 KD-trees</h3>    
+
+*KD* represents K-dimensional   
+
+1. Model and APIs   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_24.png)   
+
+2. Grid implementation: concepts and problem    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_25.png)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_26.png)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_27.png)  
+
+**Solution:** Use a tree to represent a recursive subdivision of 2d space.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_28.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_29.png)   
+
+3. 2d tree - construction   
+
+Recursively partition plane into two half-planes.  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_30.png)    
+
+4. 2d tree - implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_31.png)   
+
+5. Applications   
+
+* Range search in a 2d tree   
+
+* Nearest neighbor search in a 2d tree   
+
+<h3 id="5_2_4">5.2.4 Interval search trees</h3>    
+
+<h3 id="5_2_5">5.2.5 Rectangle intersection</h3>    
