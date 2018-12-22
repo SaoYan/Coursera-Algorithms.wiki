@@ -35,7 +35,7 @@
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_4.png)   
 
-4. 2-3 implementation   
+4. 2-3 tree implementation   
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_5_5.png)   
 
