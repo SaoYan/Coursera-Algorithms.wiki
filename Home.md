@@ -12,4 +12,11 @@
   * Elementary Sorts
 * Week 3
   * Mergesort
-  * Quicksort
+  * Quicksort  
+* Week 4  
+  * Priority Queues  
+  * Elementary Symbol Tables   
+  * Binary Search Trees   
+* Week 5  
+  * Balanced Search Trees   
+  * Geometric Applications  
