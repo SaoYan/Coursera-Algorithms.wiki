@@ -22,3 +22,6 @@
 * Week 6  
   * Hash Tables  
   * Symbol Table Applications  
+* Week 7  
+  * Undirected Graphs  
+  * Directed Graphs  

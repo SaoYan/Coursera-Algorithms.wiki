@@ -17,9 +17,67 @@
 
 <h2 id="7_1">7.1 Undirected Graphs</h2>     
 
-<h3 id="7_1_1">7.1.1 Introduction</h3>  
+<h3 id="7_1_1">7.1.1 Introduction</h3>    
 
-<h3 id="7_1_2">7.1.2 APIs</h3>  
+**Graph** Set of *vertices* connected pairwise by *edges*   
+**Degree (or valency) of a vertex** the number of edges incident to the vertex  
+**Path** Sequence of vertices connected by edges  
+**Cycle** Path whose first and last vertices are the same  
+Two vertices are *connected* if there is a path between them.    
+**Connected components** subsets of the graph where each pair of vertices is connected   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_1.png)    
+
+**Examples of graph-processing problems**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_2.png)  
+
+<h3 id="7_1_2">7.1.2 APIs</h3>    
+
+1. Graph representation - overview   
+
+* **Graph drawing** Provides intuition about the structure of the graph; can be misleading!   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_3.png)    
+
+* Data structure - Vertex representation   
+
+In his lecture, we use integers between *0* and *V – 1* to represent vertices. We can convert the integers to the actual vertex names via symbol table.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_4.png)  
+
+* Handling anomalies  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_5.png)    
+
+2. APIs   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_6.png)   
+
+**Typical graph-processing code using the above APIs**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_7.png)    
+
+3. Set-of-edges graph representation  
+
+Maintain a list of the edges (linked list or array).  
+(Not widely used: inefficient for implementing graph operations.)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_8.png)   
+
+4. Adjacency-matrix graph representation   
+
+(Not widely used: too memory-consuming (*N^2*))   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_9.png)   
+
+5. Adjacency-list graph representation   
+
+Maintain vertex-indexed array of lists.   
+(Actually we use an abstract data type called *bags* rather than lists. *Bag* is implemented with a linked list, but we don't have to think about it when we're talking about graphs.)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_10.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_11.png)   
 
 <h3 id="7_1_3">7.1.3 Depth-first search</h3>  
 
