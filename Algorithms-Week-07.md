@@ -163,11 +163,11 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_28.png)    
 
-3. Find a (general) cycle that uses every edge exactly once  
+3. Find a (general) cycle that uses every edge exactly once (Euler cycle)  
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_29.png)    
 
-4. Find a cycle that visits every vertex exactly once  
+4. Find a cycle that visits every vertex exactly once (Hamilton cycle)  
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_30.png)    
 
