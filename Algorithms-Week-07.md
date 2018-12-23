@@ -79,7 +79,11 @@ Maintain vertex-indexed array of lists.
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_10.png)   
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_11.png)   
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_12.png)   
+
 <h3 id="7_1_3">7.1.3 Depth-first search</h3>  
+
+
 
 <h3 id="7_1_4">7.1.4 Breadth-first search</h3>  
 
