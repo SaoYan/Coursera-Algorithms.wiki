@@ -83,9 +83,48 @@ Maintain vertex-indexed array of lists.
 
 <h3 id="7_1_3">7.1.3 Depth-first search</h3>  
 
+1. Basic idea & Design pattern   
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_13.png)     
 
-<h3 id="7_1_4">7.1.4 Breadth-first search</h3>  
+**How to implement?**  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_14.png)     
+
+2. Demo & Implementation   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Depth_First_Search.mp4) for a demo!  
+
+Java code (using the graph APIs)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_15.png)     
+
+3. DFS properties   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_16.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_17.png)      
+
+4. Depth-first search application: flood fill  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_18.png)      
+
+<h3 id="7_1_4">7.1.4 Breadth-first search</h3>    
+
+1. Basic idea   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_19.png)      
+
+2. Demo & Implementation   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Breadth_First_Search.mp4) for a demo!  
+
+Java code (using the graph APIs)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_20.png)     
+
+3. BFS properties   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_21.png)     
 
 <h3 id="7_1_5">7.1.5 Connected components</h3>  
 
