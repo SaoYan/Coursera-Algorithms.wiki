@@ -126,9 +126,58 @@ Java code (using the graph APIs)
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_21.png)     
 
-<h3 id="7_1_5">7.1.5 Connected components</h3>  
+4. Breadth-first search application    
+
+**routing** Fewest number of hops in a communication network.   
+
+<h3 id="7_1_5">7.1.5 Connected components</h3>    
+
+1. Connectivity queries   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_22.png)     
+
+2. Connected components   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_23.png)    
+
+3. Basic idea   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_24.png)    
+
+4. Demo & Implementation   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Connected_Components.mp4) for a demo!   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_25.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_26.png)    
 
 <h3 id="7_1_6">7.1.6 Challenges</h3>    
+
+1. Is a graph bipartite?   
+
+**[bipartite](https://en.wikipedia.org/wiki/Bipartite_graph)** a graph whose vertices can be divided into two disjoint and independent sets *U* and *V* such that every edge connects one vertex in *U* to one in *V*.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_27.png)     
+
+2. Find a cycle   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_28.png)    
+
+3. Find a (general) cycle that uses every edge exactly once  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_29.png)    
+
+4. Find a cycle that visits every vertex exactly once  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_30.png)    
+
+5. Are two graphs identical except for vertex names?  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_31.png)    
+
+6. Lay out a graph in the plane without crossing edges   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_32.png)    
 
 <h2 id="7_2">7.2 Directed Graphs</h2>     
 
