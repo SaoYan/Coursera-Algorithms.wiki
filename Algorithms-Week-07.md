@@ -179,13 +179,74 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_32.png)    
 
-<h2 id="7_2">7.2 Directed Graphs</h2>     
+<h2 id="7_2">7.2 Directed Graphs（Digraph）</h2>     
 
-<h3 id="7_2_1">7.2.1 Introduction</h3>  
+<h3 id="7_2_1">7.2.1 Introduction</h3>    
 
-<h3 id="7_2_2">7.2.2 APIs</h3>  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_33.png)    
 
-<h3 id="7_2_3">7.2.3 Search</h3>  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_34.png)    
+
+<h3 id="7_2_2">7.2.2 APIs</h3>    
+
+1. Digraph APIs   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_35.png)    
+
+2. Adjacency-lists digraph representation    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_39.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_36.png)    
+
+3. Java implementation    
+
+Review the implementation for the undirected graph:    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_37.png)    
+
+The only modification is the *assEdge()* method!   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_36.png)    
+
+<h3 id="7_2_3">7.2.3 Search</h3>    
+
+**Reachability Problem** Find all vertices reachable from s along a directed path.   
+
+1. Breadth-first search     
+
+* Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Digraph_Depth_First_Search.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_42.png)    
+
+* The code is precisely the same as undirected graph!   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_40.png)    
+
+* Digraph depth-first search summary   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_41.png)    
+
+2. Depth-first search   
+
+* Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Digraph_Breadth_First_Search.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_43.png)    
+
+* Extension: Multiple-source shortest paths    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_44.png)    
+
+**How to implement?** Use BFS, but initialize by *enqueuing all source vertices*.     
+
+* Again, the code is identical to undirected graphs.   
+
+* Application: web crawler   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_45.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_46.png)    
+
+**Why not use DFS?** If using DFS, you're gonna go far away in your search for the web. There's some web pages that would trap such a search by creating new web pages and make links to them the first time you visit them. You wouldn't get very far with BFS, and that's often what you want for such a search.     
 
 <h3 id="7_2_4">7.2.4 Topological sort</h3>  
 
