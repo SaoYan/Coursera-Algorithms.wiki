@@ -181,6 +181,10 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 <h2 id="7_2">7.2 Directed Graphs（Digraph）</h2>     
 
+**Overview**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_59.png)    
+
 <h3 id="7_2_1">7.2.1 Introduction</h3>    
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_33.png)    
