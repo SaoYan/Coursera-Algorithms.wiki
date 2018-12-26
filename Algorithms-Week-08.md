@@ -1,7 +1,7 @@
 * [8.1 Minimum Spanning Trees](#8_1)    
   * [8.1.1 Introduction](#8_1_1)  
   * [8.1.2 Greedy algorithm](#8_1_2)
-  * [8.1.3 Edge-weighted graph API](#8_1_3)  
+  * [8.1.3 Edge-weighted graph APIs](#8_1_3)  
   * [8.1.4 Kruskal's algorithm](#8_1_4)  
   * [8.1.5 Prim's algorithm](#8_1_5)    
   * [8.1.6 Context](#8_1_6)   
@@ -19,13 +19,129 @@
 
 <h3 id="8_1_1">8.1.1 Introduction</h3>    
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_1.png)    
+
 <h3 id="8_1_2">8.1.2 Greedy algorithm</h3>    
 
-<h3 id="8_1_3">8.1.3 Edge-weighted graph API</h3>    
+1. Simplifying assumptions   
+* Edge weights are distinct.   
+* Graph is connected.   
+
+**Consequence** MST exists and is unique.   
+
+2. Cut property   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_2.png)    
+
+**Proof**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_3.png)    
+
+3. Greedy algorithm   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/MST_Greedy_Algorithm.mp4) for a demo.    
+
+* Start with all edges colored gray.   
+* Find cut with no black crossing edges; color its min-weight edge black.   
+* Repeat until V - 1 edges are colored black.   
+
+**Correctness**    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_4.png)    
+
+**How to implement**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_5.png)    
+
+4. Removing two simplifying assumptions    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_6.png)    
+
+<h3 id="8_1_3">8.1.3 Edge-weighted graph APIs</h3>      
+
+1. *Edge* abstraction    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_7.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_8.png)    
+
+2. Edge-weighted graph APIs    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_9.png)    
+
+3. Edge-weighted graph: adjacency-lists representation    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_10.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_11.png)    
+
+4. MST representation    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_12.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_13.png)    
 
 <h3 id="8_1_4">8.1.4 Kruskal's algorithm</h3>    
 
+1. Demo    
+
+Consider edges in ascending order of weight. Add next edge to tree T unless doing so would create a cycle.    
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/MST_Kruskal_Algorithm.mp4) for a demo.    
+
+2. Correctness    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_14.png)    
+
+3. Implementation challenge    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_15.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_16.png)    
+
+4. Java code   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_17.png)    
+
+5. Analysis    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_18.png)    
+
 <h3 id="8_1_5">8.1.5 Prim's algorithm</h3>    
+
+1. Demo   
+
+* Start with vertex 0 and greedily grow tree T.   
+* Add to T the min weight edge with exactly one endpoint in T.   
+* Repeat until V - 1 edges.   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/MST_Prim_Algorithm.mp4) for a demo.    
+
+2. Correctness    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_19.png)    
+
+3. **Implementation Challenge**** Find the min weight edge with exactly one endpoint in T.   
+
+* Brute-force: try all edges :-( *liner time*   
+* Lazy implement: Use priority queue (see 4).    
+* Eager implementation: (see 5).  
+
+4. Prim's algorithm: lazy implementation    
+
+* Demo   
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/MST_Prim_Algorithm_Lazy.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_20.png)    
+
+* Code   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_21.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_22.png)    
+
+* Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_23.png)    
+
+5. aa
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/MST_Prim_Algorithm_Eager.mp4) for a demo.    
 
 <h3 id="8_1_6">8.1.6 Context</h3>    
 
