@@ -139,11 +139,28 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_23.png)    
 
-5. aa
+**Disadvantage**: linear space :-(   
 
+5. Prim's algorithm: eager implementation   
+
+* Demo   
 Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/MST_Prim_Algorithm_Eager.mp4) for a demo.    
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_24.png)    
+
+**How to decrease a key in MinPQ?**    
+Use a new data structure: indexed priority queue (which is an extension of basic MinPQ)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_25.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_26.png)    
+
+* Analysis  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_27.png)    
+
 <h3 id="8_1_6">8.1.6 Context</h3>    
+
+Read the slides.   
 
 <h2 id="8_2">8.2 Shortest Path</h2>     
 
