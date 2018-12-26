@@ -309,3 +309,7 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 * Analysis   
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_58.png)     
+
+* One more thing...   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_61.png)     
