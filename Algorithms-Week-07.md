@@ -298,6 +298,12 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 * Implementation   
 
+**Review: Connected components in an undirected graph**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_60.png)     
+
+**Only modify two lines! Strong components in a digraph**   
+
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_57.png)     
 
 * Analysis   
