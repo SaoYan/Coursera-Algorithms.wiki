@@ -213,7 +213,7 @@ The only modification is the *assEdge()* method!
 
 **Reachability Problem** Find all vertices reachable from s along a directed path.   
 
-1. Breadth-first search     
+1. Depth-first search     
 
 * Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Digraph_Depth_First_Search.mp4) for a demo.    
 
@@ -227,7 +227,7 @@ The only modification is the *assEdge()* method!
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_41.png)    
 
-2. Depth-first search   
+2. Breadth-first search    
 
 * Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Digraph_Breadth_First_Search.mp4) for a demo.    
 
@@ -248,6 +248,52 @@ The only modification is the *assEdge()* method!
 
 **Why not use DFS?** If using DFS, you're gonna go far away in your search for the web. There's some web pages that would trap such a search by creating new web pages and make links to them the first time you visit them. You wouldn't get very far with BFS, and that's often what you want for such a search.     
 
-<h3 id="7_2_4">7.2.4 Topological sort</h3>  
+<h3 id="7_2_4">7.2.4 Topological sort</h3>    
 
-<h3 id="7_2_5">7.2.5 Strong components</h3>    
+1. Concept   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_47.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_51.png)    
+
+**Case study**: Precedence scheduling   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_48.png)    
+
+2. Solution    
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Digraph_Topological_Sort.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_49.png)    
+
+3. Correctness proof   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_50.png)    
+
+<h3 id="7_2_5">7.2.5 Strong components</h3>     
+
+1. Concept   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_52.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_53.png)   
+
+**Each vertex is its own strong component.**    
+
+2. Kosaraju-Sharir algorithm    
+
+* Intuition   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_54.png)   
+
+* Demo   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_7/Digraph_Strong_Components.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_55.png)   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_56.png)   
+
+* Implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_57.png)     
+
+* Analysis   
