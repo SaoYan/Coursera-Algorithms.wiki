@@ -301,3 +301,5 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_57.png)     
 
 * Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_58.png)     
