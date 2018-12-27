@@ -10,7 +10,7 @@
   * [8.2.2 Shortest-paths properties](#8_2_2)  
   * [8.2.3 Dijkstra's algorithm](#8_2_3)  
   * [8.2.4 Edge-weighted DAGs](#8_2_4)  
-  * [8.2.5 Negative weights](#8_2_5)     
+  * [8.2.5 Bellman-Ford algorithm](#8_2_5)     
 
 
 <h1 id="week_8">Week 8</h1>      
@@ -225,6 +225,73 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_46.png)    
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_47.png)    
 
+4. One more thing...   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_48.png)    
+
 <h3 id="8_2_4">8.2.4 Edge-weighted DAGs</h3>    
 
-<h3 id="8_2_5">8.2.5 Negative weights</h3>   
+Q. Suppose that an edge-weighted digraph has no directed cycles (DAG). Is it easier to find shortest paths than in a general digraph?   
+A. Yes!   
+
+1. Demo   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/Edge_Weighted_DAGs.mp4) for a demo.    
+
+2. Correctness   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_49.png)    
+
+3. Code   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_50.png)    
+
+4. Extension: Longest paths in edge-weighted DAGs   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_51.png)    
+
+5. Application: Parallel job scheduling    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_52.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_53.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_54.png)    
+
+<h3 id="8_2_5">8.2.5 Bellman-Ford algorithm</h3>     
+
+1. Dealing with negative weights: fail attempts   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_55.png)    
+
+2. Negative cycles   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_56.png)    
+
+3. Bellman-Ford algorithm   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_57.png)    
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/Bellman_Ford_Algorithm.mp4) for a demo.    
+
+**Analysis**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_58.png)    
+
+**Practical implementation**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_59.png)    
+
+4. Finding a negative cycle    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_60.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_61.png)    
+
+5. Negative cycle application: arbitrage detection   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_62.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_63.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_64.png)    
+
+### Shortest-path summary   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_65.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_66.png)     
