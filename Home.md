@@ -25,3 +25,6 @@
 * Week 7  
   * Undirected Graphs  
   * Directed Graphs  
+* Week 8  
+  * Minimum Spanning Trees   
+  * Shortest paths  
