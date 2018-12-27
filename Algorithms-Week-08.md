@@ -164,11 +164,66 @@ Read the slides.
 
 <h2 id="8_2">8.2 Shortest Path</h2>     
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_28.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_29.png)    
+
 <h3 id="8_2_1">8.2.1 APIs</h3>    
+
+1. *Edge* abstraction     
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_30.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_31.png)    
+
+2. Edge-weighted digraph APIs   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_32.png)    
+
+3. Edge-weighted digraph: adjacency-lists representation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_33.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_34.png)    
+
+4. Single-source shortest paths APIs   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_35.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_36.png)    
 
 <h3 id="8_2_2">8.2.2 Shortest-paths properties</h3>    
 
+1. Data structures for single-source shortest paths   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_37.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_38.png)    
+
+2. Edge relaxation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_39.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_40.png)    
+
+3. Shortest-paths optimality conditions    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_41.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_42.png)    
+
+4. Generic shortest-paths algorithm   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_43.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_44.png)    
+
 <h3 id="8_2_3">8.2.3 Dijkstra's algorithm</h3>    
+
+1. Demo   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_8/Dijkstra_Algorithm.mp4) for a demo.    
+
+2. Correctness   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_45.png)    
+
+3. Java code   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_46.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_47.png)    
 
 <h3 id="8_2_4">8.2.4 Edge-weighted DAGs</h3>    
 
