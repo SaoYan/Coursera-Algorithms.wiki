@@ -1,4 +1,4 @@
-* [9.1 Maximum Flow](#9_1)    
+* [9.1 Maximum Flow & Minimum Cut](#9_1)    
   * [9.1.1 Introduction](#9_1_1)  
   * [9.1.2 Ford-Fulkerson algorithm](#9_1_2)
   * [9.1.3 Maxflow-Mincut theorem](#9_1_3)  
@@ -16,15 +16,105 @@
 
 <h1 id="week_9">Week 9</h1>      
 
-<h2 id="9_1">9.1 Maximum Flow</h2>     
+<h2 id="9_1">9.1 Maximum Flow & Minimum Cut</h2>     
 
 <h3 id="9_1_1">9.1.1 Introduction</h3>    
 
+1. Mincut problem   
+
+* Input   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_5.png)    
+
+* Definition   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_1.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_2.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_3.png)    
+
+* Mincut problem   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_4.png)    
+
+2. Maxflow problem   
+
+* Input  
+
+Same as Mincut.  
+
+* Definition   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_6.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_7.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_8.png)    
+
+* Maxflow problem    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_9.png)    
+
+3. Summary   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_10.png)    
+
 <h3 id="9_1_2">9.1.2 Ford-Fulkerson algorithm</h3>    
+
+1. Demo   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_9/Ford_Fulkerson_Algorithm.mp4) for a demo.    
+
+**Idea: increase flow along augmenting paths**   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_11.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_12.png)    
+
+2. Summary and challenge   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_13.png)    
 
 <h3 id="9_1_3">9.1.3 Maxflow-Mincut theorem</h3>    
 
+1. Relationship between flows and cuts   
+
+* Flow-value lemma   
+(Proof: By induction on the size of B)  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_14.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_15.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_16.png)    
+
+* Weak duality   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_17.png)    
+
+2. Maxflow-mincut theorem   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_18.png)    
+
+**Proof**   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_19.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_20.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_21.png)    
+
+3. Computing a Mincut from a Maxflow   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_22.png)    
+
 <h3 id="9_1_4">9.1.4 Running time analysis</h3>    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_23.png)    
+
+1. Ford-Fulkerson algorithm with integer capacities   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_24.png)    
+
+**Bad case**   
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_9/Ford_Fulkerson_Bad_Case.mp4) for a bad case example.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_25.png)    
+
+2. How to choose augmenting paths   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_8_26.png)    
 
 <h3 id="9_1_5">9.1.5 Java implementation</h3>    
 

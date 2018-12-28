@@ -28,3 +28,6 @@
 * Week 8  
   * Minimum Spanning Trees   
   * Shortest paths  
+* Week 9  
+  * Maximum Flow & Minimum Cut    
+  * String Sorts  
