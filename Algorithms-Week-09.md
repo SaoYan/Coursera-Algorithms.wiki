@@ -118,6 +118,33 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 <h3 id="9_1_5">9.1.5 Java implementation</h3>    
 
+1. Flow network representation - overview   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_27.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_28.png)    
+
+2. Flow edge API   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_29.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_30.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_31.png)    
+
+3. Flow network API   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_32.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_33.png)    
+
+4. Flow network: adjacency-lists representation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_34.png)    
+
+5. Ford-Fulkerson: Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_35.png)    
+
+**Finding a shortest augmenting path (cf. breadth-first search)**  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_36.png)    
+
 <h3 id="9_1_6">9.1.6 Applications</h3>    
 
 <h2 id="9_2">9.2 String Sorts</h2>     
