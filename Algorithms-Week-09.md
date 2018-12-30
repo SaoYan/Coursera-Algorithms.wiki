@@ -145,11 +145,19 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 **Finding a shortest augmenting path (cf. breadth-first search)**  
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_36.png)    
 
+### Summary   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_36.png)    
+
 <h3 id="9_1_6">9.1.6 Applications</h3>    
+
+Read the slides.   
 
 <h2 id="9_2">9.2 String Sorts</h2>     
 
 <h3 id="9_2_1">9.2.1 Strings in Java</h3>    
+
+
 
 <h3 id="9_2_2">9.2.2 Key-indexed counting</h3>    
 
