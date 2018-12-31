@@ -151,17 +151,70 @@ Read the slides.
 
 ### Summary   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_36.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_37.png)    
 
 <h2 id="9_2">9.2 String Sorts</h2>     
 
 <h3 id="9_2_1">9.2.1 Strings in Java</h3>    
 
+1. The char data type   
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_38.png)    
+
+2. The String data type   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_39.png)    
+
+**Performance**   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_40.png)    
+
+3. The StringBuilder data type   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_41.png)    
+
+4. String vs. StringBuilder   
+
+* reverse a string   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_42.png)    
+
+* array of suffixes    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_43.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_44.png)    
+
+Note!
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_45.png)    
+
+4. Alphabets   
+
+For different applications it might be entirely appropriate to customize the code to a particular alphabet!   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_46.png)    
 
 <h3 id="9_2_2">9.2.2 Key-indexed counting</h3>    
 
+1. Demo   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_9/Key_Indexed_Counting.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_47.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_48.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_49.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_50.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_51.png)    
+
+**exercise**   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_53.png)    
+
+2. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_52.png)    
+
 <h3 id="9_2_3">9.2.3 LSD radix sort</h3>    
+
+
 
 <h3 id="9_2_4">9.2.4 MSD radix sort</h3>    
 
