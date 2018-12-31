@@ -307,3 +307,23 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 (lcp: longest common prefix)
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_77.png)    
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_76.png)    
+
+3. Suffix sorting: worst-case input   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_78.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_79.png)    
+
+4. Manber-Myers MSD algorithm   
+
+**Basic idea** double the number of characters that it looks at in each passthrough of the array   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_80.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_81.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_82.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_83.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_84.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_85.png)    
+
+### String sorting summary   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_86.png)    
