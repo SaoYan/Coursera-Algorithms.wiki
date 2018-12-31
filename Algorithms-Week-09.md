@@ -214,9 +214,44 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 <h3 id="9_2_3">9.2.3 LSD radix sort</h3>    
 
+1. Least-significant-digit-first (LSD) string sort   
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_54.png)    
+
+2. Implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_55.png)    
+
+3. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_56.png)    
 
 <h3 id="9_2_4">9.2.4 MSD radix sort</h3>    
+
+1. Most-significant-digit-first (MSD) string sort    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_57.png)    
+
+2. Variable-length strings   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_58.png)    
+
+3. Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_59.png)    
+
+4. Potential for disastrous performance   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_60.png)    
+
+**Solution** Cutoff to insertion sort for small subarrays.   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_61.png)    
+
+5. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_62.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_63.png)    
 
 <h3 id="9_2_5">9.2.5 3-way radix quicksort</h3>    
 
