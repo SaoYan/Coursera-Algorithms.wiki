@@ -253,6 +253,57 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_62.png)    
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_63.png)    
 
+6. MSD string sort vs. quicksort for strings   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_64.png)    
+
+**Goal** Combine advantages of MSD and quicksort (9.2.5).   
+
 <h3 id="9_2_5">9.2.5 3-way radix quicksort</h3>    
 
+1. Basic idea   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_65.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_66.png)    
+
+2. Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_67.png)    
+
+3. Analysis   
+
+* 3-way string quicksort vs. standard quicksort   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_68.png)    
+
+* 3-way string quicksort vs. MSD string sort   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_69.png)    
+
+### Summary    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_70.png)    
+
 <h3 id="9_2_6">9.2.6 Suffix arrays</h3>    
+
+1. Case study 1 - Keyword-in-context search   
+
+* Problem   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_71.png)    
+
+* Solution   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_72.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_73.png)    
+
+2. Case study 2 - Longest repeated substring   
+
+* Problem   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_74.png)    
+
+* Solution   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_75.png)    
+
+* Implementation   
+(lcp: longest common prefix)
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_77.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_9_76.png)    
