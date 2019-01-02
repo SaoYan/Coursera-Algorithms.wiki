@@ -1,7 +1,8 @@
 * [10.1 Tries](#10_1)    
-  * [10.1.1 R-way tries](#10_1_1)  
-  * [10.1.2 Ternary search tries](#10_1_2)
-  * [10.1.3 Character-based operations](#10_1_3)   
+  * [10.1.1 Introduction](#10_1_1)  
+  * [10.1.2 R-way tries](#10_1_2)  
+  * [10.1.3 Ternary search tries](#10_1_3)
+  * [10.1.4 Character-based operations](#10_1_4)   
 * [10.2 Substring Search](#10_2)  
   * [10.2.1 Introduction](#10_2_1)  
   * [10.2.2 Brute force](#10_2_2)  
@@ -14,11 +15,73 @@
 
 <h2 id="10_1">10.1 Tries</h2>     
 
-<h3 id="10_1_1">10.1.1 R-way tries</h3>    
+<h3 id="10_1_1">10.1.1 Introduction</h3>    
 
-<h3 id="10_1_2">10.1.2 Ternary search tries</h3>    
+1. Review - symbol table  
 
-<h3 id="10_1_3">10.1.3 Character-based operations</h3>    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_1.png)    
+
+Q. Can we do better?  
+A. Yes, if we can avoid examining the entire key, as with string sorting.    
+
+2. String symbol table API   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_2.png)    
+
+3. Cost (Using symbol table implementation)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_3.png)    
+
+This lecture: **tries** - a data structure for efficiently searching with string keys   
+
+<h3 id="10_1_2">10.1.2 R-way tries</h3>    
+
+1. Tries - structure   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_4.png)    
+
+2. Search in a trie   
+
+* Search hit   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_5.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_6.png)    
+
+* Search miss   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_7.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_8.png)    
+
+3. Insertion into a trie   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_9.png)    
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_10/Tries_Construction_Demo.mp4) for a trie construction demo.    
+
+4. Java implementation   
+
+* Trie representation    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_10.png)    
+
+* Java code    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_11.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_12.png)      
+
+5. Deletion   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_13.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_14.png)      
+
+6. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_15.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_16.png)      
+
+<h3 id="10_1_3">10.1.3 Ternary search tries</h3>    
+
+<h3 id="10_1_4">10.1.4 Character-based operations</h3>    
 
 <h2 id="10_1">10.1 Substring Search</h2>     
 
