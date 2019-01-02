@@ -78,8 +78,43 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_15.png)    
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_16.png)      
+**Solution**  Ternary search tries   
 
 <h3 id="10_1_3">10.1.3 Ternary search tries</h3>    
+
+1. Structure      
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_10/TST_Construction_Demo.mp4) for a TST construction demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_17.png)      
+
+**Exercise**  Which of the following are not key–value pairs in the TST shown below?   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_19.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_20.png)      
+
+2. Search   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_18.png)      
+
+3. 26-way trie vs. TST   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_21.png)      
+
+4. Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_22.png)      
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_23.png)      
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_24.png)      
+
+5. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_25.png)      
+
+6. TST with R^2 branching at root   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_26.png)      
+**Note**  need to deal with one- and two-letter words!   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_27.png)      
 
 <h3 id="10_1_4">10.1.4 Character-based operations</h3>    
 
