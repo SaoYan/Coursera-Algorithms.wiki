@@ -159,6 +159,10 @@ Using an 8-way trie will be slightly faster than a TST; since *the alphabet size
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_38.png)      
 
+### String symbol tables summary   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_39.png)      
+
 <h2 id="10_1">10.1 Substring Search</h2>     
 
 <h3 id="10_1_1">10.1.1 Introduction</h3>    
