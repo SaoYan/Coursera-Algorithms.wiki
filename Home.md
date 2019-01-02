@@ -31,3 +31,8 @@
 * Week 9  
   * Maximum Flow & Minimum Cut    
   * String Sorts  
+* Week 10  
+  * Tries   
+  * Substring Search  
+* Week 11   
+* Week 12   

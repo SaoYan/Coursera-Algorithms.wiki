@@ -110,6 +110,9 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_25.png)      
 
+**TST vs. hashing**   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_28.png)      
+
 6. TST with R^2 branching at root   
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_26.png)      
@@ -117,6 +120,44 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_27.png)      
 
 <h3 id="10_1_4">10.1.4 Character-based operations</h3>    
+
+1. String symbol table API   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_29.png)      
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_30.png)      
+
+2. Warmup: ordered iteration   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_31.png)      
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_32.png)      
+
+3. Prefix matches   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_33.png)      
+
+4. Longest prefix   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_34.png)      
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_35.png)      
+
+5. Application - T9 texting   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_36.png)      
+
+**How to implement** An 8-way trie, where a key is a sequence of numbers and the value is the set of words in the dictionary corresponding to that numeric sequence.     
+
+Why not a TST? (where a key is a sequence of numbers over the 8-digit alphabet (2 to 9) and the value is a set of words)   
+Using an 8-way trie will be slightly faster than a TST; since *the alphabet size is so small*, the memory usage of a multi-way trie will not be excessive.     
+
+6. Other advanced data structures   
+
+* Patricia trie    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_37.png)      
+
+* Suffix tree   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_38.png)      
 
 <h2 id="10_1">10.1 Substring Search</h2>     
 
