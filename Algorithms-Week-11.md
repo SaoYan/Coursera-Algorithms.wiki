@@ -17,9 +17,63 @@
 
 <h3 id="11_1_1">11.1.1 Regular expressions</h3>    
 
+1. Pattern matching   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_1.png)    
+
+2. Regular expressions   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_2.png)    
+
+3. Regular expression shortcuts   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_3.png)    
+
+4. Regular expression examples   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_4.png)    
+
+5. Regular expression caveat   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_5.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_6.png)    
+
 <h3 id="11_1_2">11.1.2 REs and NFAs</h3>    
 
+1. Duality between REs and DFAs (deterministic finite automaton)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_7.png)    
+
+2. Pattern matching implementation: basic plan    
+
+* first attempt    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_8.png)    
+
+* revised    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_9.png)    
+
+3. Nondeterministic finite-state automata (NFA)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_10.png)    
+
+**Example 1**    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_11.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_12.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_13.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_14.png)    
+
+**Example 2**    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_15.png)    
+
+4. Nondeterminism   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_16.png)    
+
 <h3 id="11_1_3">11.1.3 NFA simulation</h3>    
+
+1. 
 
 <h3 id="11_1_4">11.1.4 NFA construction</h3>    
 

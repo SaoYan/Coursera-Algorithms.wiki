@@ -208,7 +208,7 @@ Brute-force algorithm can be slow if text and pattern are repetitive.
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_47.png)      
 
-2. Deterministic finite state automaton (DFA)    
+2. Deterministic finite-state automaton (DFA)    
 
 Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_10/Deterministic_Finite_state_Automaton.mp4) for a demo.    
 
