@@ -257,6 +257,53 @@ But if you're doing this for unicode for a long pattern maybe that's too much me
 
 <h3 id="10_1_4">10.1.4 Boyer-Moore</h3>    
 
-1. 
+1. Intuition   
+
+* Scan characters in pattern from right to left.   
+* Can skip as many as M text chars when finding one not in the pattern.   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_57.png)    
+
+2. How much to skip?   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_58.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_59.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_60.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_61.png)    
+
+3. Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_62.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_63.png)      
+
+4. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_64.png)    
 
 <h3 id="10_1_5">10.1.5 Rabin-Karp</h3>    
+
+1. Rabin-Karp fingerprint search    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_65.png)    
+
+2. Efficiently computing the hash function   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_66.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_67.png)    
+
+3. Java code    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_68.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_69.png)    
+
+**Rabin-Karp substring search example**    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_70.png)    
+
+4. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_71.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_72.png)    
+
+### Substring search cost summary    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_73.png)    
