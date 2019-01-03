@@ -4,7 +4,7 @@
   * [11.1.3 NFA simulation](#11_1_3)
   * [11.1.4 NFA construction](#11_1_4)   
   * [11.1.5 Applications](#11_1_5)
-* [11.2 Data compression](#11_2)  
+* [11.2 Data Compression](#11_2)  
   * [11.2.1 Introduction](#11_2_1)  
   * [11.2.2 Run-length coding](#11_2_2)  
   * [11.2.3 Huffman compression](#11_2_3)  
@@ -25,7 +25,7 @@
 
 <h3 id="11_1_5">11.1.5 Applications</h3>     
 
-<h2 id="11_2">11.2 Data compression</h2>     
+<h2 id="11_2">11.2 Data Compression</h2>     
 
 <h3 id="11_2_1">11.2.1 Introduction</h3>    
 

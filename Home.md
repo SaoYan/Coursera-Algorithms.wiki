@@ -35,4 +35,6 @@
   * Tries   
   * Substring Search  
 * Week 11   
+  * Regular Expressions   
+  * Data Compression
 * Week 12   
