@@ -73,9 +73,51 @@
 
 <h3 id="11_1_3">11.1.3 NFA simulation</h3>    
 
-1. 
+1. NFA representation    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_17.png)    
+
+2. NFA simulation    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_18.png)    
+
+3. Digraph reachability  
+
+ ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_19.png)    
+
+4. Java implementation   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_20.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_21.png)    
+
+5. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_22.png)    
 
 <h3 id="11_1_4">11.1.4 NFA construction</h3>    
+
+1. Demo: Building an NFA corresponding to an RE    
+
+* **States** Include a state for each symbol in the RE, plus an accept state.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_23.png)    
+
+* **Concatenation** Add match-transition edge from state corresponding to characters in the alphabet to next state.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_24.png)    
+
+* **Parentheses** Add ε-transition edge from parentheses to next state.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_25.png)    
+
+* **Closure** Add three ε-transition edges for each * operator.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_26.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_27.png)    
+
+* **Or** Add two ε-transition edges for each | operator.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_28.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_29.png)    
+
+2. implementation   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_11/NFA_Construction_Demo.mp4) for a NFA construction demo.    
 
 <h3 id="11_1_5">11.1.5 Applications</h3>     
 
