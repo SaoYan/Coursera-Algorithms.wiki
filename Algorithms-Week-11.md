@@ -79,6 +79,8 @@
 
 2. NFA simulation    
 
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_11/NFA_Simulation_Demo.mp4) for a NFA simulation demo.    
+
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_18.png)    
 
 3. Digraph reachability  
@@ -119,7 +121,67 @@
 
 Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_11/NFA_Construction_Demo.mp4) for a NFA construction demo.    
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_30.png)    
+
+3. Java code    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_31.png)    
+
+4. Analysis   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_32.png)    
+
+**One more thing**    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_33.png)    
+
 <h3 id="11_1_5">11.1.5 Applications</h3>     
+
+[lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_11/RE_Applications.mp4)   
+
+1. Generalized regular expression print (Grep)   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_34.png)    
+
+**Industrial-strength grep implementation**    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_35.png)    
+
+2. Crossword puzzles   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_36.png)    
+
+3. Regular expressions in Java   
+
+* Validity checking   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_37.png)    
+
+* Harvesting information   
+
+Goal. Print all substrings of input that match a RE.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_39.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_40.png)    
+
+4. Regular expressions in other languages   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_38.png)    
+
+5. Algorithmic complexity attacks   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_41.png)    
+
+6. Not-so-regular expressions     
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_42.png)    
+
+### Context   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_43.png)    
+
+### Pattern-matching summary    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_44.png)    
 
 <h2 id="11_2">11.2 Data Compression</h2>     
 
