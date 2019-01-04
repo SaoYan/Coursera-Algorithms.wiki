@@ -187,7 +187,37 @@ Goal. Print all substrings of input that match a RE.
 
 <h3 id="11_2_1">11.2.1 Introduction</h3>    
 
+1. Lossless compression and expansion    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_45.png)    
+
+2. Food for thought   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_46.png)    
+
+3. Case study: genomic code    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_47.png)    
+
+4. Dealing with binary data    
+
+* Binary standard input and standard output   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_48.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_49.png)    
+
+* Binary dumps   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_50.png)    
+
+5. Universal data compression?   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_51.png)    
+
 <h3 id="11_2_2">11.2.2 Run-length coding</h3>    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_52.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_53.png)    
 
 <h3 id="11_2_3">11.2.3 Huffman compression</h3>    
 
