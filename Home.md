@@ -38,3 +38,6 @@
   * Regular Expressions   
   * Data Compression
 * Week 12   
+  * Reductions   
+  * Linear Programming   
+  * Intractability  
