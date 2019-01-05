@@ -262,3 +262,37 @@ Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/mas
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_63.png)    
 
 <h3 id="11_2_4">11.2.4 LZW compression</h3>    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_64.png)    
+
+1. Lempel-Ziv-Welch (LZW) compression   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_11/LZW_Compression_Demo.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_67.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_65.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_66.png)    
+
+2. LZW expansion     
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_11/LZW_Expansion_Demo.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_68.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_69.png)    
+
+**Tricky case**   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_70.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_71.png)    
+
+3. LZW implementation details   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_72.png)    
+
+4. LZW in the real world   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_73.png)    
+
+### Data compression summary   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_74.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_75.png)    
