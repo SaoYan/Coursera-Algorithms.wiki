@@ -221,4 +221,44 @@ Goal. Print all substrings of input that match a RE.
 
 <h3 id="11_2_3">11.2.3 Huffman compression</h3>    
 
+1. Variable-length codes    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_54.png)    
+
+Q: How do we avoid ambiguity?   
+A: Ensure that no codeword is a prefix of another.   
+
+2. Prefix-free codes: trie representation   
+
+Q: How to represent the prefix-free code?    
+A: A binary trie!  
+* Chars in leaves.   
+* Codeword is path from root to leaf.   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_56.png)      
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_55.png)    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_57.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_58.png)    
+
+2. Prefix-free codes: how to transmit the model   
+
+Q: How to write the trie?   
+A: Write preorder traversal of trie; mark leaf and internal nodes with a bit.   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_59.png)    
+
+Q: How to read in the trie?  
+A: Reconstruct from preorder traversal of trie.  
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_60.png)    
+
+3. Huffman codes   
+
+Q: How to find the **best** (using minimum number of bits) prefix-free code?   
+
+Watch the [lecture video](https://github.com/SaoYan/Coursera-Algorithms/blob/master/Week_11/Huffman_Codes_Demo.mp4) for a demo.    
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_61.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_62.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_11_63.png)    
+
 <h3 id="11_2_4">11.2.4 LZW compression</h3>    
