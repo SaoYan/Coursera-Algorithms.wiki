@@ -82,6 +82,28 @@
 
 <h3 id="12_1_4">12.1.4 Classifying problems</h3>    
 
+1. Overview  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_19.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_26.png)    
+
+2. Caveat   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_20.png)    
+
+3. Case study - Integer arithmetic reductions   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_21.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_22.png)    
+
+4. Case study - Linear algebra reductions   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_23.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_24.png)    
+
+### Reduction summary   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_25.png)    
+
 <h2 id="12_2">12.2 Linear Programming</h2>     
 
 <h3 id="12_2_1">12.2.1 Brewer’s problem</h3>    
