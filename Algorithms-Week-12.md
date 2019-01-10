@@ -18,13 +18,63 @@
 
 <h1 id="week_12">Week 12</h1>      
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_1.png)    
+
 <h2 id="12_1">12.1 Reductions</h2>     
 
 <h3 id="12_1_1">12.1.1 Introduction</h3>    
 
+1. Bird’s-eye view   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_2.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_3.png)    
+
+2. Reduction - definition   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_4.png)    
+
+**Examples**   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_5.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_6.png)    
+
 <h3 id="12_1_2">12.1.2 Designing algorithms</h3>    
 
+1. Reduction: design algorithms   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_7.png)    
+
+**Examples**   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_13.png)    
+
+2. Case study - Convex Hull  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_8.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_9.png)    
+
+3. Case study - Shortest paths on undirected graph  
+
+* Nonnegative weights  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_10.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_11.png)    
+
+* Negative weights - simple reduction invalid!  
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_12.png)    
+
 <h3 id="12_1_3">12.1.3 Establishing lower bounds</h3>    
+
+1. Lower bounds   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_13.png)    
+
+2. Linear reduction   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_14.png)    
+
+3. Case study - convex hull   
+
+
 
 <h3 id="12_1_4">12.1.4 Classifying problems</h3>    
 
