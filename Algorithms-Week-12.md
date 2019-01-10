@@ -66,15 +66,19 @@
 
 1. Lower bounds   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_13.png)    
-
-2. Linear reduction   
-
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_14.png)    
+
+2. Linear-time reduction   
+
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_15.png)    
 
 3. Case study - convex hull   
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_16.png)    
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_17.png)    
 
+### Summary   
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_18.png)    
 
 <h3 id="12_1_4">12.1.4 Classifying problems</h3>    
 
