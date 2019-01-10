@@ -106,6 +106,8 @@
 
 <h2 id="12_2">12.2 Linear Programming</h2>     
 
+![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_27.png)    
+
 <h3 id="12_2_1">12.2.1 Brewer’s problem</h3>    
 
 <h3 id="12_2_2">12.2.2 Simplex algorithm</h3>    
