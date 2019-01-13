@@ -163,9 +163,9 @@ Using an 8-way trie will be slightly faster than a TST; since *the alphabet size
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_39.png)      
 
-<h2 id="10_1">10.1 Substring Search</h2>     
+<h2 id="10_2">10.2 Substring Search</h2>     
 
-<h3 id="10_1_1">10.1.1 Introduction</h3>    
+<h3 id="10_2_1">10.2.1 Introduction</h3>    
 
 1. Intro     
 
@@ -176,7 +176,7 @@ Using an 8-way trie will be slightly faster than a TST; since *the alphabet size
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_41.png)      
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_42.png)      
 
-<h3 id="10_1_2">10.1.2 Brute force</h3>    
+<h3 id="10_2_2">10.2.2 Brute force</h3>    
 
 1. Brute-force substring search    
 
@@ -202,7 +202,7 @@ Brute-force algorithm can be slow if text and pattern are repetitive.
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_46.png)      
 
-<h3 id="10_1_3">10.1.3 Knuth-Morris-Pratt</h3>    
+<h3 id="10_2_3">10.2.3 Knuth-Morris-Pratt</h3>    
 
 1. Intuition   
 
@@ -255,7 +255,7 @@ But if you're doing this for unicode for a long pattern maybe that's too much me
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_56.png)    
 
-<h3 id="10_1_4">10.1.4 Boyer-Moore</h3>    
+<h3 id="10_2_4">10.2.4 Boyer-Moore</h3>    
 
 1. Intuition   
 
@@ -280,7 +280,7 @@ But if you're doing this for unicode for a long pattern maybe that's too much me
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_10_64.png)    
 
-<h3 id="10_1_5">10.1.5 Rabin-Karp</h3>    
+<h3 id="10_2_5">10.2.5 Rabin-Karp</h3>    
 
 1. Rabin-Karp fingerprint search    
 
