@@ -209,7 +209,7 @@ Review the implementation for the undirected graph:
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_37.png)    
 
-The only modification is the *assEdge()* method!   
+The only modification is the *addEdge()* method!   
 
 ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_7_36.png)    
 
