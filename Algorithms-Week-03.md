@@ -26,38 +26,38 @@ The basic idea is simple
 
 1. Merging operation
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_1.png)  
+![](assets/Algorithm_week_3_1.png)  
 
 2. Java Assertions  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_2.png)  
+![](assets/Algorithm_week_3_2.png)  
 
 3. Mergesort implementation  
 
 * Java Implementation (recursive)  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_3.png)   
+![](assets/Algorithm_week_3_3.png)   
 
 **Note** It's important to *not* create the auxiliary array in the recursive routine because that could lead to extensive cost of extra array creation. And you'll sometimes see Mergesort performing poorly because of that bug.
 
 * Trace  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_4.png)   
+![](assets/Algorithm_week_3_4.png)   
 
 
 4. Analysis - Running Time   
 
 * Proposition   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_5.png)   
+![](assets/Algorithm_week_3_5.png)   
 
 * Proof  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_6.png)  
+![](assets/Algorithm_week_3_6.png)  
 
 If D(N) satisfies D(N) = 2 D(N / 2) + N for N > 1, with D(1) = 0, then D(N) = ?  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_7.png)  
+![](assets/Algorithm_week_3_7.png)  
 
 5. Analysis - Memory   
 
@@ -68,22 +68,22 @@ If D(N) satisfies D(N) = 2 D(N / 2) + N for N > 1, with D(1) = 0, then D(N) = ?
 
 * Use insertion sort for small subarrays.   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_8.png)  
+![](assets/Algorithm_week_3_8.png)  
 
 * Stop if already sorted. (helps with partially sorted arrays)  
 If the biggest item in first half <= the smallest item in second half, then it is already done!  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_9.png)   
+![](assets/Algorithm_week_3_9.png)   
 
 * Eliminate the copy to the auxiliary array by switching the role of the input and auxiliary array in each recursive call. (save time, but not space   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_10.png)   
+![](assets/Algorithm_week_3_10.png)   
 
 <h3 id="3_1_2">3.1.2 Bottom-up Mergesort</h3>   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_11.png)   
+![](assets/Algorithm_week_3_11.png)   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_12.png)   
+![](assets/Algorithm_week_3_12.png)   
 
 <h3 id="3_1_3">3.1.3 Sorting Complexity</h3>   
 
@@ -93,9 +93,9 @@ Read the slides!
 
 Comparators: a Java mechanism that helps us sort the same data on different sort keys  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_13.png)    
+![](assets/Algorithm_week_3_13.png)    
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_14.png)   
+![](assets/Algorithm_week_3_14.png)   
 
 Review [the demo in last week](https://github.com/SaoYan/Coursera-Algorithms/wiki/Algorithms-Week-2#2_2_1): sort an array of Date objects, implementing *Comparable* interface.   
 
@@ -103,7 +103,7 @@ Modify with *Comparator* interface: [code is here.](https://github.com/SaoYan/Co
 
 <h3 id="3_1_5">3.1.5 Stability</h3>   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_15.png)  
+![](assets/Algorithm_week_3_15.png)  
 
 **Note:** stability statement depends on the implementation!   
 * less() rather than less_or_equal()   
@@ -111,15 +111,15 @@ Modify with *Comparator* interface: [code is here.](https://github.com/SaoYan/Co
 
 1. Insertion sort is stable     
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_16.png)    
+![](assets/Algorithm_week_3_16.png)    
 
 2. Selection sort is not stable     
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_17.png)   
+![](assets/Algorithm_week_3_17.png)   
 
 3. Shellsort is not stable     
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_18.png)   
+![](assets/Algorithm_week_3_18.png)   
 
 4. Mergesort is stable   
 
@@ -137,29 +137,29 @@ Mergesort is stable as long as the merge operation is stable. Whether that opera
   * no smaller entry to the right of j   
 * Sort each piece recursively.  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_19.png)   
+![](assets/Algorithm_week_3_19.png)   
 
 2. Partition Operation   
 
 [Here is an animation of partition](http://www.cs.armstrong.edu/liang/animation/web/QuickSortPartition.html)   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_20.png)   
+![](assets/Algorithm_week_3_20.png)   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_21.png)    
+![](assets/Algorithm_week_3_21.png)    
 
 3. Quicksort implementation  
 
 * Java code  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_22.png)   
+![](assets/Algorithm_week_3_22.png)   
 
 * Trace  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_23.png)   
+![](assets/Algorithm_week_3_23.png)   
 
 4. Notes about Implementation Details   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_27.png)    
+![](assets/Algorithm_week_3_27.png)    
 
 5. Analysis   
 
@@ -175,7 +175,7 @@ In the worst case the random shuffle puts the items exactly in order. Number of 
 
 Refer to the slides for detailed proof.
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_24.png)   
+![](assets/Algorithm_week_3_24.png)   
 
 * Memory  
 
@@ -191,17 +191,17 @@ Quicksort is not stable since it involves long-range exchanges.
 
 * (Like mergesort) Insertion sort small subarrays.   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_25.png)    
+![](assets/Algorithm_week_3_25.png)    
 
 * Median of sample   
 
 Try to estimate the partitioning element to be near the middle rather than just arbitrarily use the first element. One thing that we can do is **sample the items, and then take a median of the sample**. This is actually not worth the cost for enlarged samples, but for three it's worthwhile, slightly reducing the number of compares.   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_26.png)   
+![](assets/Algorithm_week_3_26.png)   
 
 <h3 id="3_2_2">3.2.2 Selection</h3>    
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_28.png)   
+![](assets/Algorithm_week_3_28.png)   
 
 Use partition to solve this problem: refer to the slides~   
 
@@ -219,31 +219,31 @@ Partition array into 3 parts so that:
 * No larger entries to left of lt.   
 * No smaller entries to right of gt.    
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_29.png)   
+![](assets/Algorithm_week_3_29.png)   
 
 How to implement:  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_30.png)   
+![](assets/Algorithm_week_3_30.png)   
 
 2. Quicksort with 3-way partitioning - Java Implementation
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_31.png)    
+![](assets/Algorithm_week_3_31.png)    
 
 <h3 id="3_2_4">3.2.4 System Sorts</h3>   
 
 1. Java system sorts  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_32.png)   
+![](assets/Algorithm_week_3_32.png)   
 
 Q: Why does Arrays.sort() in Java use mergesort instead of quicksort when sorting reference types?   
 A: (1) stability (2) *N log N* guaranteed performance  
 
 2. Which algorithm to use?   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_33.png)   
+![](assets/Algorithm_week_3_33.png)   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_34.png)     
+![](assets/Algorithm_week_3_34.png)     
 
 <h3 id="3_2_5">3.2.5 Sorting Summary</h3>    
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_3_35.png)   
+![](assets/Algorithm_week_3_35.png)   

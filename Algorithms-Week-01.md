@@ -42,7 +42,7 @@ with their union.
 
 1. Data structure
 Integer array id[] of length N; p and q are connected if and only if they have the same id.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_1.png)
+![](assets/Algorithm_week_1_1.png)
 * Union command: To merge components containing p and q, change all entries whose id equals id[p] to id[q].  
 * Connected query: Check if p and q have the same id.  
 
@@ -64,13 +64,13 @@ public void union(int p, int q) {
 ```
 
 3. Time complexity  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_2.png)
+![](assets/Algorithm_week_1_2.png)
 
 <h3 id="1_1_2">1.1.2 Algorithm 2 - Quick Union</h3>
 
 1. Data structure
 Integer array id[] of length N; id[i] is parent of i.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_3.png)
+![](assets/Algorithm_week_1_3.png)
 * Union command: To merge components containing p and q, set the id of p's root to the id of q's root.  
 * Connected query: Check if p and q have the same root.  
 
@@ -95,7 +95,7 @@ public void union(int p, int q) {
 ```
 
 3. Time complexity  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_4.png)
+![](assets/Algorithm_week_1_4.png)
 
 <h3 id="1_1_3">1.1.3 Improvement 1 - Weighted Quick Union</h3>
 
@@ -103,8 +103,8 @@ public void union(int p, int q) {
 * Goal: avoiding tall trees
 * Keep track of size of each tree (number of objects).
 * Always link root of smaller tree to root of larger tree.
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_5.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_6.png)
+![](assets/Algorithm_week_1_5.png)  
+![](assets/Algorithm_week_1_6.png)
 
 2. Implementation  
 [Get access to complete code.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_1/WeightedQuickUnion)
@@ -126,25 +126,25 @@ public void union(int p, int q) {
 ```
 
 3. Analysis  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_7.png)  
+![](assets/Algorithm_week_1_7.png)  
 **Proof**  
 The depth of *x* increases by 1 whenever tree *T1* containing *x* is merged into another tree *T2*.  
 * The size of the tree containing *x* at least doubles since | *T2* | ≥ | *T1* |.  
 * Size of tree containing x can double at most *log2 N* times.  
 Thus the depth of *x* increases for at most *log2 N* times.  
 Based on the above proposition, the time complexity of weighted quick union is as follows.
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_8.png)
+![](assets/Algorithm_week_1_8.png)
 
 <h3 id="1_1_4">1.1.4 Improvement 2 - Path Compression</h3>
 
 1. The model  
 Just after computing the root of p, set the id of each examined node to point to that root.  
 Look at this simple demo:  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_9.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_10.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_11.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_12.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_13.png)  
+![](assets/Algorithm_week_1_9.png)  
+![](assets/Algorithm_week_1_10.png)  
+![](assets/Algorithm_week_1_11.png)  
+![](assets/Algorithm_week_1_12.png)  
+![](assets/Algorithm_week_1_13.png)  
 
 2. Implementation  
 [Get access to complete code.](https://github.com/SaoYan/Coursera-Algorithms/tree/master/Week_1/WeightedQuickUnionPC)
@@ -163,11 +163,11 @@ private int findRoot(int p) {
 ```
 
 3. Analysis  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_14.png)
+![](assets/Algorithm_week_1_14.png)
 
 <h3 id="1_1_5">1.1.5 Union Find - Summary</h3>
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_15.png)
+![](assets/Algorithm_week_1_15.png)
 
 <h3 id="1_1_6">1.1.6 Union Find - Application: Percolation</h3>
 
@@ -187,8 +187,8 @@ Refer to the slides or see [this webpage](http://coursera.cs.princeton.edu/algs4
 
 2. Cost  
 Cost of basic operations  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_16.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_17.png)  
+![](assets/Algorithm_week_1_16.png)  
+![](assets/Algorithm_week_1_17.png)  
 
 3. Frequency  
 
@@ -200,7 +200,7 @@ for (int i = 0; i < N; i++)
     count++;
 ```
 Given input size N    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_18.png)  
+![](assets/Algorithm_week_1_18.png)  
 
 * 2nd Example: 2-SUM
 ```
@@ -211,31 +211,31 @@ for (int i = 0; i < N; i++)
       count++;
 ```
 Given input size N    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_19.png)  
+![](assets/Algorithm_week_1_19.png)  
 
 4. Simplifications  
 
 * Cost model: Use some basic operation as a proxy for running time.  
 For the 2-SUM example we use *array access* as cost model.    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_20.png)   
+![](assets/Algorithm_week_1_20.png)   
 
 * Tilde notation  
   * Estimate running time (or memory) as a function of input size N.  
   * Ignore lower order terms.  
 For the 2-SUM example:  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_21.png)  
+![](assets/Algorithm_week_1_21.png)  
 
 **Supplementary - Some discrete sum that are often used**  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_22.png)  
+![](assets/Algorithm_week_1_22.png)  
 
 <h3 id="1_2_2">1.2.2 Order-of-growth Classifications</h3>
 
 1. Common order-of-growth classifications  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_23.png)
+![](assets/Algorithm_week_1_23.png)
 
 2. Practical implications of order-of-growth  
 **Note: nowadays, we need linear or linearithmic algorithms in practical.**  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_24.png)  
+![](assets/Algorithm_week_1_24.png)  
 
 3. Case Study: Binary search  
 
@@ -260,7 +260,7 @@ public static int binarySearch(int[] a, int key) {
 }
 ```
 Mathematical Analysis  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_25.png)
+![](assets/Algorithm_week_1_25.png)
 
 <h3 id="1_2_3">1.2.3 Theory of Algorithms</h3>
 
@@ -277,7 +277,7 @@ Mathematical Analysis
   * Expected cost for random input.
   * Need a model for “random” input.
   * Provides a way to predict performance.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_26.png)
+![](assets/Algorithm_week_1_26.png)
 
 2. Why studying theory of algorithms?
 * Goals
@@ -291,19 +291,19 @@ Mathematical Analysis
   * No algorithm can provide a better performance guarantee.
 
 3. Commonly-used notations in the theory of algorithms  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_27.png)
+![](assets/Algorithm_week_1_27.png)
 
 **Explanation 1**  
 * If an algorithm is of O(g(n)), it means that the running time of the algorithm as n gets larger is **at most** proportional to g(n).
 * If an algorithm is of Omega(g(n)), it means that the running time of the algorithm as n gets larger is **at least** proportional to g(n).
 
 **Explanation 2**  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_28.png)
+![](assets/Algorithm_week_1_28.png)
 
 <h3 id="1_2_4">1.2.4 Memory</h3>
 
 1. Typical memory usage for primitive types and arrays  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_29.png)
+![](assets/Algorithm_week_1_29.png)
 
 2. Typical memory usage for objects in Java
 * Object overhead: 16 bytes
@@ -312,12 +312,12 @@ Mathematical Analysis
 
 **Example 1**  
 A Date object uses 32 bytes of memory.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_30.png)
+![](assets/Algorithm_week_1_30.png)
 
 **Example 2**  
 A virgin String of length N uses ~ 2N bytes of memory.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_31.png)
+![](assets/Algorithm_week_1_31.png)
 
 <h3 id="1_2_5">1.2.5 Summary - Analysis of Algorithms</h3>  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_1_32.png)  
+![](assets/Algorithm_week_1_32.png)  

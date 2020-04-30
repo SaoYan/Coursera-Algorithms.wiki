@@ -18,33 +18,33 @@
 <h2 id="2_1">2.1 Stacks and Queues</h2>  
 
 * Stacks and queues  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_1.png)  
+![](assets/Algorithm_week_2_1.png)  
 *Stack:* last in first out (LIFO)
 *Queue:* first in first out (FIFO)
 * Modular programming  
 Key idea: separate interface and implementation  
 *Client:* client has many implementation from which to choose; client can't know details of implementation  
 *Implementation:* many clients can re-use the same implementation; implementation can't know details of client needs  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_2.png)  
+![](assets/Algorithm_week_2_2.png)  
 
 <h3 id="2_1_1">2.1.1 Stacks</h3>
 
 **Warmup - Simple demo: a stack of strings**  
 1. API  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_3.png)  
+![](assets/Algorithm_week_2_3.png)  
 
 2. Test client  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_4.png)
+![](assets/Algorithm_week_2_4.png)
 
 3. Linked-list implementation  
 * push  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_5.png)  
+![](assets/Algorithm_week_2_5.png)  
 * pop  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_6.png)  
+![](assets/Algorithm_week_2_6.png)  
 * Analysis
   * Running time: Every operation takes constant time in the worst case.
   * Memory: A stack with N items uses ~ 40 N bytes. (This doesn't include the memory of strings themselves, which are owned by the clients.)  
-  ![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_7.png)  
+  ![](assets/Algorithm_week_2_7.png)  
 
 4. Array implementation  
 Use array s[] to store N items on stack.  
@@ -55,7 +55,7 @@ Use array s[] to store N items on stack.
 * Overflow: what if N exceeds capacity? (modification: [*resizing array*](#2_1_2))
 * Null items: allow null items to be inserted
 * Loitering: still holding a reference to an object when it is no longer needed (we need to modify this for efficient use of memory)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_8.png)
+![](assets/Algorithm_week_2_8.png)
 
 <h3 id="2_1_2">2.1.2 Resizing Arrays</h3>  
 
@@ -68,25 +68,25 @@ Question: How to grow and shrink the array?
 **Too expensive!**  
 * Need to copy all items to a new array
 * Inserting first N items takes quadratic time.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_9.png)  
+![](assets/Algorithm_week_2_9.png)  
 
 2. Modification: ensure that array resizing happens **infrequently**  
 * How to grow array: If array is full, double the size of array.  
 * How to shrink array: If array is **one-quarter full**, halve the size of array.  
 Q: Why not halve the size of array when it is one-half full?  
 A: Too expensive in worst case. Consider push-pop-push-pop-... sequence when array is full, in which case each operation takes time proportional to N.
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_10.png)  
+![](assets/Algorithm_week_2_10.png)  
 
 3. Performance analysis  
 Here we use [amortized analysis](https://en.wikipedia.org/wiki/Amortized_analysis): Average running time per operation over a worst-case sequence of operations.  
 **Proposition**: Starting from an empty stack, any sequence of M push and
 pop operations takes time proportional to M. (and so the amortized cost would be constant time)  
 A simple example: the cost of inserting first N items is  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_11.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_12.png)  
+![](assets/Algorithm_week_2_11.png)  
+![](assets/Algorithm_week_2_12.png)  
 
 4. Which implementation to choose: resizing array vs. linked list  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_13.png)    
+![](assets/Algorithm_week_2_13.png)    
 Case study: Let's say in an Internet switch where packets are coming through at a great rate, you wouldn't want to be in a situation where you're missing some data because something got slow all of a sudden. Therefore, resizing array wouldn't be suitable in this situation.  
 * If the client wants to be sure that every operation's going to be fast, then linked list is the choice.  
 * If the client cares about the total amount of time, then the resizing array always has much less total cost, because individual operations are fast.  
@@ -96,10 +96,10 @@ Case study: Let's say in an Internet switch where packets are coming through at 
 1. Linked-list implementation  
 
 * enqueue  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_14.png)
+![](assets/Algorithm_week_2_14.png)
 
 * dequeue  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_15.png)  
+![](assets/Algorithm_week_2_15.png)  
 
 注意和stacks的实现区别：  
 stacks：从linked-list的first进入，也从first出  
@@ -108,7 +108,7 @@ queue：从linked-list的last进入，从first出
 
 2. Array implementation  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_16.png)
+![](assets/Algorithm_week_2_16.png)
 
 **This would be the programming exercise for this week!**
 
@@ -121,14 +121,14 @@ We don't have to implement a separate stack class for each type! Use Java generi
 * Avoid casting in client.  
 * Discover type mismatch errors at compile-time instead of run-time.  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_17.png)  
+![](assets/Algorithm_week_2_17.png)  
 
 1. Generic stack: linked-list implementation  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_18.png)  
+![](assets/Algorithm_week_2_18.png)  
 
 2. Generic stack: array implementation - non-trivial!  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_19.png)   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_20.png)  
+![](assets/Algorithm_week_2_19.png)   
+![](assets/Algorithm_week_2_20.png)  
 
 Doing that ugly cast is not the optimal solution to this technical problem, but solving this problem is beyond this course.
 
@@ -153,11 +153,11 @@ A: Make stack implement the *java.lang.Iterable* interface.
 
 Q: What is *Iterable*?  
 A: Has a method that returns an *Iterator*.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_21.png)
+![](assets/Algorithm_week_2_21.png)
 
 Q: What is an *Iterator*?  
 A: Has methods *hasNext()* and *next()*.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_22.png)
+![](assets/Algorithm_week_2_22.png)
 
 Q: Why bother implementing all these?  
 A: Java supports elegant client code.  
@@ -169,19 +169,19 @@ for (String s : stack) /*which means: for each s in stack*/
 ```
 
 1. Stack iterator: linked-list implementation  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_23.png)
+![](assets/Algorithm_week_2_23.png)
 
 2. Stack iterator: array implementation  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_24.png)
+![](assets/Algorithm_week_2_24.png)
 
 <h2 id="2_2">2.2 Elementary Sorts</h2>
 
 <h3 id="2_2_1">2.2.1 Introduction</h3>
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_25.png)
+![](assets/Algorithm_week_2_25.png)
 
 1. Callbacks: roadmap  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_26.png)
+![](assets/Algorithm_week_2_26.png)
 
 2. Callbacks: example - sort an array of Dates
 ```
@@ -268,38 +268,38 @@ public class SortSimpleDemo {
 
 * In iteration i, find index min of smallest remaining entry.
 * Swap a[i] and a[min].  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_27.png)
+![](assets/Algorithm_week_2_27.png)
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_28.png)  
+![](assets/Algorithm_week_2_28.png)  
 * Running time is insensitive to input. Quadratic time, even if input is sorted
 
 <h3 id="2_2_3">2.2.3 Insertion Sort</h3>
 
 * In iteration i, swap a[i] with each larger entry to its left.  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_29.png)  
+![](assets/Algorithm_week_2_29.png)  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_30.png)  
+![](assets/Algorithm_week_2_30.png)  
 
 * Running time is sensitive to input!
   * Best case. If the array is in ascending order, insertion sort makes N - 1 compares and 0 exchanges.
   * Worst case. If the array is in descending order (and no duplicates), insertion sort makes ~ ½ N 2 compares and ~ ½ N 2 exchanges  
 
 More discussion: what about partially-sorted arrays?  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_31.png)  
+![](assets/Algorithm_week_2_31.png)  
 
 <h3 id="2_2_4">2.2.4 Shellsort</h3>  
 
 1. h-sorted array   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_32.png)  
+![](assets/Algorithm_week_2_32.png)  
 
 Q: How to h-sort an array?   
 A: Insertion sort, with stride length h.   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_33.png)  
+![](assets/Algorithm_week_2_33.png)  
 
 2. Shelsort  
 
 * Intuition   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_34.png)  
+![](assets/Algorithm_week_2_34.png)  
 **NOTE** The proof of this face is more subtle than you'd think!  
 
 * Which increment sequence to use?    
@@ -311,10 +311,10 @@ A: Insertion sort, with stride length h.
 **Finding the best increment sequence is still an open problem!**  
 
 * Implementation  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_35.png)    
+![](assets/Algorithm_week_2_35.png)    
 
 * Analysis  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_36.png)  
+![](assets/Algorithm_week_2_36.png)  
 **Accurate model has not yet been discovered (!)**  
 
 <h3 id="2_2_5">2.2.5 Shuffling</h3>   
@@ -323,8 +323,8 @@ A: Insertion sort, with stride length h.
 1. Shuffle sort  
 * Generate a random real number for each array entry  
 * Sort the array using the real numbers as keys  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_37.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_38.png)  
+![](assets/Algorithm_week_2_37.png)    
+![](assets/Algorithm_week_2_38.png)  
 
 2. Knuth shuffling  
 
@@ -339,8 +339,8 @@ We can do better.
 
 3. Case study  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_39.png)  
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_2_40.png)   
+![](assets/Algorithm_week_2_39.png)  
+![](assets/Algorithm_week_2_40.png)   
 
 <h3 id="2_2_6">2.2.6 Convex Hull</h3>    
 

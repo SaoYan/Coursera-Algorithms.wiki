@@ -18,7 +18,7 @@
 
 <h1 id="week_12">Week 12</h1>      
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_1.png)    
+![](assets/Algorithm_week_12_1.png)    
 
 <h2 id="12_1">12.1 Reductions</h2>     
 
@@ -26,87 +26,87 @@
 
 1. Bird’s-eye view   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_2.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_3.png)    
+![](assets/Algorithm_week_12_2.png)    
+![](assets/Algorithm_week_12_3.png)    
 
 2. Reduction - definition   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_4.png)    
+![](assets/Algorithm_week_12_4.png)    
 
 **Examples**   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_5.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_6.png)    
+![](assets/Algorithm_week_12_5.png)    
+![](assets/Algorithm_week_12_6.png)    
 
 <h3 id="12_1_2">12.1.2 Designing algorithms</h3>    
 
 1. Reduction: design algorithms   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_7.png)    
+![](assets/Algorithm_week_12_7.png)    
 
 **Examples**   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_13.png)    
+![](assets/Algorithm_week_12_13.png)    
 
 2. Case study - Convex Hull  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_8.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_9.png)    
+![](assets/Algorithm_week_12_8.png)    
+![](assets/Algorithm_week_12_9.png)    
 
 3. Case study - Shortest paths on undirected graph  
 
 * Nonnegative weights  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_10.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_11.png)    
+![](assets/Algorithm_week_12_10.png)    
+![](assets/Algorithm_week_12_11.png)    
 
 * Negative weights - simple reduction invalid!  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_12.png)    
+![](assets/Algorithm_week_12_12.png)    
 
 <h3 id="12_1_3">12.1.3 Establishing lower bounds</h3>    
 
 1. Lower bounds   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_14.png)    
+![](assets/Algorithm_week_12_14.png)    
 
 2. Linear-time reduction   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_15.png)    
+![](assets/Algorithm_week_12_15.png)    
 
 3. Case study - convex hull   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_16.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_17.png)    
+![](assets/Algorithm_week_12_16.png)    
+![](assets/Algorithm_week_12_17.png)    
 
 ### Summary   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_18.png)    
+![](assets/Algorithm_week_12_18.png)    
 
 <h3 id="12_1_4">12.1.4 Classifying problems</h3>    
 
 1. Overview  
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_19.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_26.png)    
+![](assets/Algorithm_week_12_19.png)    
+![](assets/Algorithm_week_12_26.png)    
 
 2. Caveat   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_20.png)    
+![](assets/Algorithm_week_12_20.png)    
 
 3. Case study - Integer arithmetic reductions   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_21.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_22.png)    
+![](assets/Algorithm_week_12_21.png)    
+![](assets/Algorithm_week_12_22.png)    
 
 4. Case study - Linear algebra reductions   
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_23.png)    
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_24.png)    
+![](assets/Algorithm_week_12_23.png)    
+![](assets/Algorithm_week_12_24.png)    
 
 ### Reduction summary   
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_25.png)    
+![](assets/Algorithm_week_12_25.png)    
 
 <h2 id="12_2">12.2 Linear Programming</h2>     
 
-![](https://github.com/SaoYan/Coursera-Algorithms/blob/master/assets/Algorithm_week_12_27.png)    
+![](assets/Algorithm_week_12_27.png)    
 
 <h3 id="12_2_1">12.2.1 Brewer’s problem</h3>    
 
